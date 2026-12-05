@@ -1,0 +1,17 @@
+{
+  "name": "暖暖水彩启蒙乐园 · 0–6岁有声绘本与点读",
+  "short_name": "暖暖绘本",
+  "description": "适合 0–6 岁宝宝的暖色调水彩有声绘本与六大点读启蒙乐园（认图、认字、字母、拼音、简单英语、古诗词），支持温柔跟读与 A4 打印。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FAF5EB",
+  "theme_color": "#FAF5EB",
+  "icons": [
+    {
+      "src": "assets/images/book2/cover.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

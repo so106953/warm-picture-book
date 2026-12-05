@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+
+  <defs>
+    <filter id="wc" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="3" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="paperWash" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#F5ECDC"/>
+    </radialGradient>
+    <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6B7FA3"/>
+      <stop offset="55%" stop-color="#8FA4C4"/>
+      <stop offset="100%" stop-color="#D7C8B8"/>
+    </linearGradient>
+    <linearGradient id="warmRoom" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8E9D2"/>
+      <stop offset="65%" stop-color="#F1DCC0"/>
+      <stop offset="100%" stop-color="#E2C49F"/>
+    </linearGradient>
+    <linearGradient id="morningSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8E1EE"/>
+      <stop offset="60%" stop-color="#EAF2E9"/>
+      <stop offset="100%" stop-color="#FBF3E2"/>
+    </linearGradient>
+    <linearGradient id="sunsetSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8B89A"/>
+      <stop offset="50%" stop-color="#F6D7B2"/>
+      <stop offset="100%" stop-color="#FBF0D9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#paperWash)"/>
+
+      <rect width="800" height="600" fill="url(#nightSky)"/>
+      <circle cx="400" cy="240" r="140" fill="#FDF2C8" opacity="0.18" filter="url(#softGlow)"/>
+      <path d="M435,140 A105,105 0 1,0 485,310 A82,82 0 1,1 435,140 Z" fill="#F9E08B" filter="url(#wc)"/>
+      <!-- 微笑月亮表情 -->
+      <path d="M358,232 Q366,240 374,232" stroke="#9D7D3B" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <circle cx="352" cy="245" r="7" fill="#F3B7A2" opacity="0.5"/>
+      <!-- 星星与软云 -->
+      <g fill="#FCE8A6" filter="url(#softGlow)">
+        <circle cx="190" cy="150" r="7"/><circle cx="620" cy="170" r="9"/><circle cx="660" cy="280" r="6"/>
+        <circle cx="145" cy="290" r="5"/><circle cx="560" cy="115" r="5"/><circle cx="270" cy="110" r="6"/>
+      </g>
+      <g fill="#EBF1F6" opacity="0.72" filter="url(#wc)">
+        <ellipse cx="210" cy="445" rx="120" ry="42"/><ellipse cx="290" cy="430" rx="85" ry="38"/>
+        <ellipse cx="600" cy="465" rx="130" ry="45"/><ellipse cx="520" cy="445" rx="90" ry="36"/>
+      </g>
+    
+  <!-- 柔和奶油水彩画框晕边 -->
+  <rect x="8" y="8" width="784" height="584" rx="18" fill="none" stroke="#F8F0E3" stroke-width="16" opacity="0.65"/>
+</svg>

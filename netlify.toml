@@ -1,0 +1,25 @@
+[build]
+  publish = "."
+  command = ""
+
+# HTML、周更清单与 Service Worker 始终检查最新，确保每周更新立刻生效
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/content/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# 图片与离线 MP3 音频开启长期缓存，大幅提升国内首次加载后的二次秒开体验
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#FAF5EB" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>暖暖水彩启蒙乐园 · 0–6岁有声绘本与点读跟读</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="css/style.css?v=16" />
+  <link rel="stylesheet" href="css/print.css?v=16" media="print" />
+</head>
+<body>
+  <!-- 护眼夜间暖光滤镜层 -->
+  <div id="night-warm-overlay" class="night-warm-overlay" aria-hidden="true"></div>
+
+  <!-- 顶部主导航栏 -->
+  <header id="app-header" class="app-header">
+    <div class="header-left">
+      <button id="btn-home-logo" class="brand-btn" aria-label="返回首页">
+        <span class="brand-icon">🌙</span>
+        <div class="brand-text">
+          <span class="brand-title">暖暖启蒙乐园</span>
+          <span class="brand-sub">0–6岁有声绘本 · 点读跟读</span>
+        </div>
+      </button>
+    </div>
+
+    <div class="header-center" id="age-filter-bar" role="tablist" aria-label="分龄切换">
+      <button class="age-pill active" data-age="all" role="tab" aria-selected="true">全部</button>
+      <button class="age-pill" data-age="0-2" role="tab" aria-selected="false">0–2 岁</button>
+      <button class="age-pill" data-age="2-4" role="tab" aria-selected="false">2–4 岁</button>
+      <button class="age-pill" data-age="4-6" role="tab" aria-selected="false">4–6 岁</button>
+    </div>
+
+    <div class="header-right">
+      <span id="timer-badge" class="timer-badge hidden" title="护眼倒计时">⏱️ 15:00</span>
+      <button id="btn-parent-lock" class="parent-lock-btn" title="长按约 1.5 秒打开家长设置与 A4 打印">
+        <span class="lock-ring-wrap">
+          <svg class="lock-ring" viewBox="0 0 36 36">
+            <circle class="lock-ring-bg" cx="18" cy="18" r="15"></circle>
+            <circle class="lock-ring-progress" cx="18" cy="18" r="15"></circle>
+          </svg>
+          <span class="lock-icon">🛡️</span>
+        </span>
+        <span class="lock-label">家长角 · 打印</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 主内容区（首页 / 绘本阅读器 / 六大启蒙点读馆） -->
+  <main id="app-main" class="app-main"></main>
+
+  <!-- 轻提示 Toast -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- 家长角弹窗（护眼定时、语速、夜间暖光、统一 A4 PDF 打印中心） -->
+  <div id="parent-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="parent-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="parent-modal-title">🛡️ 轻家长角</h2>
+          <p class="modal-sub">专为爸妈准备的护眼控制与 A4 打印中心</p>
+        </div>
+        <button id="btn-close-parent" class="icon-close-btn" aria-label="关闭">✕</button>
+      </div>
+      <div id="parent-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- 护眼休息提醒弹窗 -->
+  <div id="rest-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card rest-card">
+      <div class="rest-moon">🌙✨</div>
+      <h2>小眼睛该休息一下啦</h2>
+      <p>今天已经听读了很棒的故事，让我们看看窗外远处的绿树，或者和爸爸妈妈一起玩会儿积木吧！</p>
+      <div class="rest-actions">
+        <button id="btn-rest-continue" class="btn-soft">再读 5 分钟</button>
+        <button id="btn-rest-home" class="btn-primary">好的，先休息</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 专属 A4 打印排版容器（仅在 @media print 打印/导出 PDF 时显示） -->
+  <section id="print-root" class="print-root" aria-hidden="true"></section>
+
+  <script type="module" src="js/app.js?v=16"></script>
+</body>
+</html>
