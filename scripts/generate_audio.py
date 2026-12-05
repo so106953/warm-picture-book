@@ -10,7 +10,7 @@ import re
 from pathlib import Path
 import edge_tts
 
-ROOT = Path("/Volumes/wenjian/AI/Gemini/warm-picture-book")
+ROOT = Path(__file__).resolve().parent.parent
 ZH_VOICE = "zh-CN-XiaoxiaoNeural"
 ZH_RATE = "-12%"
 EN_VOICE = "en-US-JennyNeural"
