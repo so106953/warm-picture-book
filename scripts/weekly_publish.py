@@ -43,7 +43,16 @@ def step_verify_assets():
     for k in ["a", "o", "e", "i", "u", "v"]:
         for t in range(1, 5):
             urls.append(f"assets/audio/learning/py_{k}_t{t}.mp3")
-    urls.extend(["assets/images/avatars/mimi.jpg", "assets/images/avatars/duoduo.jpg"])
+    urls.extend([
+        "assets/images/avatars/mimi.jpg",
+        "assets/images/avatars/duoduo.jpg",
+        "assets/images/sprites/mimi_stand.png",
+        "assets/images/sprites/mimi_walk.png",
+        "assets/images/sprites/mimi_happy.png",
+        "assets/images/sprites/duoduo_stand.png",
+        "assets/images/sprites/duoduo_walk.png",
+        "assets/images/sprites/duoduo_happy.png",
+    ])
 
     urls = sorted(set(urls))
     errors = []
@@ -56,6 +65,10 @@ def step_verify_assets():
             head = p.read_bytes()[:2]
             if head != b"\xff\xd8":
                 errors.append(f"损坏 JPEG: {rel}")
+        elif rel.endswith(".png"):
+            head = p.read_bytes()[:4]
+            if head != b"\x89PNG":
+                errors.append(f"损坏 PNG: {rel}")
     if errors:
         print(f"❌ 校验未通过（共 {len(errors)} 项问题）：")
         for e in errors[:20]:

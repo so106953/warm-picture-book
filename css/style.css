@@ -2008,11 +2008,191 @@ body.night-mode {
   flex-wrap: wrap;
 }
 
-/* ================= 60fps 2D 卡通角色骨骼动画 ================= */
-.cartoon-stage-svg {
+/* ================= 60fps 绘本原画水彩纸偶动画 ================= */
+.puppet-stage {
+  position: relative;
   width: 100%;
   height: 100%;
+  overflow: hidden;
+  background: #FAF5EB;
+}
+
+.puppet-stage-bg {
+  position: absolute;
+  inset: -4%;
+  width: 108%;
+  height: 108%;
+  object-fit: cover;
+  filter: blur(2.5px) brightness(1.06) saturate(0.92);
+  animation: bgGentleDrift 12s ease-in-out infinite alternate;
+}
+
+@keyframes bgGentleDrift {
+  from { transform: scale(1.02) translateX(-1.5%); }
+  to { transform: scale(1.07) translateX(1.5%); }
+}
+
+.puppet-stage-veil {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 60%, rgba(255, 253, 248, 0.25) 0%, rgba(250, 245, 235, 0.52) 100%);
+  pointer-events: none;
+}
+
+.puppet-layer,
+.fx-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.puppet-anchor {
+  position: absolute;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.puppet-rig {
+  position: relative;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  transform-origin: bottom center;
+}
+
+.puppet-flip {
+  position: relative;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+}
+
+.puppet-flip.is-flipped {
+  transform: scaleX(-1);
+}
+
+.puppet-img {
+  height: 100%;
+  width: auto;
   display: block;
+  filter: drop-shadow(0 8px 14px rgba(96, 72, 52, 0.18));
+}
+
+.is-talking-puppet .puppet-img {
+  animation: puppetTalkPulse 0.34s ease-in-out infinite alternate;
+}
+
+@keyframes puppetTalkPulse {
+  from { transform: scale(1, 1); }
+  to { transform: scale(1.03, 0.97) translateY(-3px); }
+}
+
+.puppet-shadow {
+  position: absolute;
+  bottom: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 68%;
+  height: 14px;
+  border-radius: 50%;
+  background: rgba(96, 72, 52, 0.2);
+  filter: blur(4px);
+  z-index: -1;
+}
+
+.puppet-hat-prop {
+  position: absolute;
+  top: -16%;
+  left: 50%;
+  transform: translateX(-50%) rotate(-5deg);
+  width: 64%;
+  pointer-events: none;
+  animation: hatBob 1.3s ease-in-out infinite;
+}
+
+.puppet-hat-prop svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 4px 6px rgba(96, 72, 52, 0.16));
+}
+
+@keyframes hatBob {
+  0%, 100% { transform: translateX(-50%) rotate(-6deg) translateY(0); }
+  50% { transform: translateX(-50%) rotate(4deg) translateY(-6px); }
+}
+
+.puppet-shoes-pair {
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 16px;
+}
+
+.shoe-pill {
+  width: 28px;
+  height: 14px;
+  border-radius: 999px;
+  border: 2px solid #5A4537;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16);
+}
+
+.fx-float-emoji,
+.fx-sparkle-burst,
+.fx-wind-blast,
+.fx-apple-arc,
+.fx-splash-emoji,
+.fx-duck-apple,
+.fx-swap-left,
+.fx-swap-right {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  font-size: 38px;
+  filter: drop-shadow(0 4px 8px rgba(96, 72, 52, 0.18));
+}
+
+.fx-float-emoji {
+  animation: floatMark 1.6s ease-in-out infinite;
+}
+
+.fx-sparkle-burst {
+  font-size: 42px;
+  animation: jumpSurprise 1s ease-in-out infinite;
+}
+
+.fx-wind-blast {
+  font-size: 38px;
+  animation: windGust 1.3s ease-out infinite;
+}
+
+.fx-apple-arc {
+  font-size: 42px;
+  animation: appleFly 1.5s ease-in-out infinite;
+}
+
+.fx-splash-emoji {
+  font-size: 42px;
+  animation: waterSplash 1.1s ease-in-out infinite;
+}
+
+.fx-duck-apple {
+  font-size: 40px;
+  animation: duckSwim 3s ease-in-out infinite;
+}
+
+.fx-swap-left {
+  font-size: 34px;
+  animation: swapLeft 1.4s ease-in-out infinite;
+}
+
+.fx-swap-right {
+  font-size: 34px;
+  animation: swapRight 1.4s ease-in-out infinite;
 }
 
 .stage-paused * {

@@ -3,7 +3,7 @@
 // 2. 柔和 Web Audio API 彩蛋音效（零外部依赖、轻柔不刺耳）
 // 3. 温和跟读流程：慢速示范 -> 2秒水波纹留白跟读 -> 轻声鼓励（并支持可选小话筒录音回放）
 
-import { PRAISE_LIST } from './data/learning.js?v=19';
+import { PRAISE_LIST } from './data/learning.js?v=20';
 
 class AudioEngine {
   constructor() {
