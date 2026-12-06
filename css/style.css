@@ -2008,6 +2008,318 @@ body.night-mode {
   flex-wrap: wrap;
 }
 
+/* ================= 60fps 2D 卡通角色骨骼动画 ================= */
+.cartoon-stage-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.stage-paused * {
+  animation-play-state: paused !important;
+}
+
+.anim-cloud-drift {
+  animation: cloudDrift 14s ease-in-out infinite alternate;
+}
+
+@keyframes cloudDrift {
+  from { transform: translateX(-18px); }
+  to { transform: translateX(24px); }
+}
+
+.anim-sun-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sunPulse 3.6s ease-in-out infinite;
+}
+
+@keyframes sunPulse {
+  0%, 100% { transform: scale(1); opacity: 0.92; }
+  50% { transform: scale(1.09); opacity: 1; }
+}
+
+.anim-pond-ripple {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pondRipple 2.4s ease-in-out infinite;
+}
+
+@keyframes pondRipple {
+  0%, 100% { transform: scale(1); opacity: 0.85; }
+  50% { transform: scale(1.04, 0.96); opacity: 1; }
+}
+
+.anim-butterfly {
+  animation: butterflyFly 4.2s ease-in-out infinite;
+}
+
+@keyframes butterflyFly {
+  0%, 100% { transform: translate(0, 0) rotate(-4deg); }
+  33% { transform: translate(-24px, -18px) rotate(6deg); }
+  66% { transform: translate(18px, -10px) rotate(-6deg); }
+}
+
+/* 角色眨眼、说话嘴型、耳朵与头身呼吸 */
+.anim-blink {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: eyeBlink 3.8s infinite;
+}
+
+@keyframes eyeBlink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  95% { transform: scaleY(0.12); }
+}
+
+.anim-talk-mouth {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: talkMouth 0.24s ease-in-out infinite alternate;
+}
+
+@keyframes talkMouth {
+  from { transform: scaleY(0.35) scaleX(0.9); }
+  to { transform: scaleY(1.18) scaleX(1.08); }
+}
+
+.anim-head-bob {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: headBob 2.2s ease-in-out infinite;
+}
+
+@keyframes headBob {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(2.4deg); }
+}
+
+.anim-ear-left {
+  transform-box: fill-box;
+  transform-origin: top right;
+  animation: earWiggleL 1.8s ease-in-out infinite;
+}
+
+.anim-ear-right {
+  transform-box: fill-box;
+  transform-origin: top left;
+  animation: earWiggleR 1.8s ease-in-out infinite;
+}
+
+@keyframes earWiggleL {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(8deg); }
+}
+
+@keyframes earWiggleR {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(-8deg); }
+}
+
+.anim-arm-left,
+.anim-arm-right,
+.anim-point-arm {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.is-talking .anim-arm-left {
+  animation: armWave 0.65s ease-in-out infinite alternate;
+}
+
+.anim-point-arm {
+  animation: pointUp 0.7s ease-in-out infinite alternate;
+}
+
+@keyframes armWave {
+  from { transform: rotate(-6deg); }
+  to { transform: rotate(10deg); }
+}
+
+@keyframes pointUp {
+  from { transform: translateY(0) rotate(0deg); }
+  to { transform: translateY(-8px) rotate(10deg); }
+}
+
+/* 剧情动作关键帧 */
+.anim-idle-breathe {
+  animation: idleBreathe 2.4s ease-in-out infinite;
+}
+
+@keyframes idleBreathe {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+.anim-walk-search {
+  animation: walkSearch 3.2s ease-in-out infinite;
+}
+
+@keyframes walkSearch {
+  0%, 100% { transform: translateX(-38px) translateY(0) rotate(-3deg); }
+  25% { transform: translateX(0px) translateY(-10px) rotate(3deg); }
+  50% { transform: translateX(42px) translateY(0) rotate(-3deg); }
+  75% { transform: translateX(0px) translateY(-10px) rotate(3deg); }
+}
+
+.anim-peek-bend {
+  animation: peekBend 2s ease-in-out infinite;
+}
+
+@keyframes peekBend {
+  0%, 100% { transform: translateY(14px) rotate(-14deg); }
+  50% { transform: translateY(20px) rotate(-20deg); }
+}
+
+.anim-wobble-body,
+.anim-wobble-walk {
+  animation: wobbleWalk 1.1s ease-in-out infinite;
+}
+
+@keyframes wobbleWalk {
+  0%, 100% { transform: translateX(-14px) rotate(-11deg); }
+  50% { transform: translateX(14px) rotate(11deg); }
+}
+
+.anim-hop-in {
+  animation: hopIn 1.4s ease-out forwards, hopHappy 0.85s ease-in-out 1.4s infinite;
+}
+
+@keyframes hopIn {
+  0% { transform: translateX(130px) translateY(0); }
+  50% { transform: translateX(55px) translateY(-32px); }
+  100% { transform: translateX(0) translateY(0); }
+}
+
+.anim-hop-happy,
+.anim-skip-forward {
+  animation: hopHappy 0.78s ease-in-out infinite;
+}
+
+@keyframes hopHappy {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+.anim-jump-surprise {
+  animation: jumpSurprise 0.9s ease-in-out infinite;
+}
+
+@keyframes jumpSurprise {
+  0%, 100% { transform: translateY(0) scale(1); }
+  35% { transform: translateY(-26px) scale(1.04); }
+  70% { transform: translateY(0) scale(0.98); }
+}
+
+.anim-sniff-lean {
+  animation: sniffLean 1.2s ease-in-out infinite;
+}
+
+@keyframes sniffLean {
+  0%, 100% { transform: rotate(8deg) translateX(8px); }
+  50% { transform: rotate(15deg) translateX(16px) translateY(4px); }
+}
+
+.anim-sneeze-blast {
+  animation: sneezeBlast 1.3s ease-in-out infinite;
+}
+
+@keyframes sneezeBlast {
+  0%, 30% { transform: rotate(-16deg) translateX(-12px) scale(1.05); }
+  45%, 65% { transform: rotate(18deg) translateX(26px) scale(0.96); }
+  100% { transform: rotate(0deg) translateX(0); }
+}
+
+.anim-wind-gust {
+  animation: windGust 1.3s ease-out infinite;
+}
+
+@keyframes windGust {
+  0%, 35% { opacity: 0; transform: translateX(-20px) scaleX(0.4); }
+  55% { opacity: 1; transform: translateX(35px) scaleX(1.25); }
+  100% { opacity: 0; transform: translateX(95px) scaleX(1.4); }
+}
+
+.anim-apple-fly {
+  animation: appleFly 1.6s ease-in-out infinite;
+}
+
+@keyframes appleFly {
+  0% { transform: translate(0, 0) rotate(0deg); }
+  50% { transform: translate(115px, -85px) rotate(180deg); }
+  100% { transform: translate(230px, 22px) rotate(360deg); }
+}
+
+.anim-splash {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: waterSplash 1.2s ease-in-out infinite;
+}
+
+@keyframes waterSplash {
+  0%, 100% { transform: scaleY(0.85); opacity: 0.7; }
+  50% { transform: scaleY(1.18); opacity: 1; }
+}
+
+.anim-duck-swim {
+  animation: duckSwim 3.4s ease-in-out infinite;
+}
+
+@keyframes duckSwim {
+  0% { transform: translateX(85px) translateY(0); }
+  50% { transform: translateX(-28px) translateY(-6px); }
+  100% { transform: translateX(-55px) translateY(2px); }
+}
+
+.anim-laugh-kick {
+  animation: laughKick 0.6s ease-in-out infinite;
+}
+
+@keyframes laughKick {
+  0%, 100% { transform: rotate(-5deg) translateY(0); }
+  50% { transform: rotate(5deg) translateY(-10px); }
+}
+
+.anim-shoe-swap-left {
+  animation: swapLeft 1.4s ease-in-out infinite;
+}
+
+.anim-shoe-swap-right {
+  animation: swapRight 1.4s ease-in-out infinite;
+}
+
+@keyframes swapLeft {
+  0% { transform: translate(105px, 60px) rotate(0deg); }
+  50% { transform: translate(0px, -45px) rotate(-18deg); }
+  100% { transform: translate(-105px, 65px) rotate(0deg); }
+}
+
+@keyframes swapRight {
+  0% { transform: translate(-105px, 60px) rotate(0deg); }
+  50% { transform: translate(0px, 25px) rotate(18deg); }
+  100% { transform: translate(105px, 65px) rotate(0deg); }
+}
+
+.anim-float-mark {
+  animation: floatMark 1.6s ease-in-out infinite;
+}
+
+@keyframes floatMark {
+  0%, 100% { transform: translateY(0); opacity: 0.85; }
+  50% { transform: translateY(-12px); opacity: 1; }
+}
+
+.anim-sparkle-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sparkleRing 1.8s linear infinite;
+}
+
+@keyframes sparkleRing {
+  from { transform: rotate(0deg) scale(0.95); }
+  to { transform: rotate(360deg) scale(1.06); }
+}
+
 /* ================= 响应式适配（平板竖屏 & 手机） ================= */
 @media (max-width: 960px) {
   .books-grid,

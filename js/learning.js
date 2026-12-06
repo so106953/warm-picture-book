@@ -9,9 +9,9 @@ import {
   PINYIN_GROUPS,
   ENGLISH_DATA,
   POETRY_LIST
-} from './data/learning.js?v=18';
-import { CHAR_PICTOGRAPHS } from './data/pictographs.js?v=18';
-import { audioEngine } from './audio.js?v=18';
+} from './data/learning.js?v=19';
+import { CHAR_PICTOGRAPHS } from './data/pictographs.js?v=19';
+import { audioEngine } from './audio.js?v=19';
 
 export function renderLearningModule(container, moduleId, { onBack, onToast }) {
   const mod = LEARNING_MODULES.find((m) => m.id === moduleId) || LEARNING_MODULES[0];

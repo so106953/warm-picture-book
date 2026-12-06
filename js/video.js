@@ -1,8 +1,9 @@
 // 🎬 暖水彩「动态微剧场」播放器引擎
 // 支持：自动连播 + 平滑运镜/弹跳/摇晃/喷嚏动效 + 中英双语/纯英/隐藏字幕切换 + 点击台词跟读 + 片尾核心词跟读彩蛋
 
-import { VIDEO_EPISODES } from './data/videos.js?v=18';
-import { audioEngine } from './audio.js?v=18';
+import { VIDEO_EPISODES } from './data/videos.js?v=19';
+import { renderCartoonStageSVG } from './cartoon-stage.js?v=19';
+import { audioEngine } from './audio.js?v=19';
 
 export function renderVideoTheater(container, episode, { onBack, onSelectEpisode, onToast }) {
   let sceneIndex = 0;
@@ -99,18 +100,12 @@ export function renderVideoTheater(container, episode, { onBack, onSelectEpisode
           </div>
         </div>
 
-        <!-- 动画微剧场大银幕 -->
+        <!-- 60fps 暖水彩 2D 卡通动画大银幕 -->
         <section class="theater-screen">
           <div class="theater-viewport">
-            <img
-              key="${scene.id}"
-              src="${scene.image}"
-              alt="${episode.title} 第 ${sceneIndex + 1} 幕"
-              class="theater-frame motion-${scene.motion || 'zoom-in'} ${isPlaying ? 'is-animating' : ''}"
-            />
+            ${renderCartoonStageSVG(episode.id, sceneIndex, isPlaying)}
 
-            <div class="theater-scene-pill">第 ${sceneIndex + 1} / ${episode.scenes.length} 幕</div>
-            ${scene.propBadge ? `<div class="theater-prop-float">${scene.propBadge}</div>` : ''}
+            <div class="theater-scene-pill">🎬 第 ${sceneIndex + 1} / ${episode.scenes.length} 幕</div>
 
             ${
               showOutro

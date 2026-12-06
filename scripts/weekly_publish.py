@@ -72,7 +72,7 @@ def step_bump_version():
     old_v = int(m.group(1)) if m else 1
     new_v = old_v + 1
 
-    for rel in ["index.html", "js/app.js", "js/learning.js", "js/parent.js", "js/reader.js", "js/audio.js", "js/video.js"]:
+    for rel in ["index.html", "js/app.js", "js/learning.js", "js/parent.js", "js/reader.js", "js/audio.js", "js/video.js", "js/cartoon-stage.js"]:
         p = ROOT / rel
         if p.exists():
             p.write_text(p.read_text(encoding="utf-8").replace(f"?v={old_v}", f"?v={new_v}"), encoding="utf-8")
