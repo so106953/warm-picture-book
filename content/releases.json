@@ -1,69 +1,57 @@
 {
   "latestDate": "2026-12-05",
-  "latestIssue": "第 1 期",
+  "latestIssue": "第 2 期",
   "currentWeek": "2026-W49",
-  "headline": "首期上线：3 本全水彩精绘绘本 + 六大实景与情景点读模块",
-  "newBookIds": [
-    "book1",
-    "book2",
-    "book3"
+  "headline": "重磅上新「🎬 英语小动画剧场」：小熊米米 & 小兔朵朵 3 集搞笑情景微动画上线！",
+  "newBookIds": [],
+  "newVideoIds": [
+    "ep1",
+    "ep2",
+    "ep3"
   ],
-  "newModuleIds": [
-    "pictures",
-    "characters",
-    "alphabet",
-    "pinyin",
-    "english",
-    "poetry"
-  ],
+  "newModuleIds": [],
   "latestItems": [
     {
-      "type": "book",
-      "id": "book1",
-      "label": "📖 绘本《谁在轻轻说话？》（0–2岁）"
+      "type": "video",
+      "id": "ep1",
+      "label": "🎬 EP01《Where Is My Hat?》我的帽子去哪儿了？"
     },
     {
-      "type": "book",
-      "id": "book2",
-      "label": "📖 绘本《小熊的晚安枕头》（2–4岁主打）"
+      "type": "video",
+      "id": "ep2",
+      "label": "🎬 EP02《A Big, Big Sneeze!》啊嚏！超级大喷嚏！"
     },
     {
-      "type": "book",
-      "id": "book3",
-      "label": "📖 绘本《云朵邮递员》（4–6岁）"
-    },
-    {
-      "type": "module",
-      "id": "pictures",
-      "label": "🐾 认图：24 张高清自然光实景照"
-    },
-    {
-      "type": "module",
-      "id": "characters",
-      "label": "字 认字：24 个田字格汉字 + 关联实景图"
-    },
-    {
-      "type": "module",
-      "id": "alphabet",
-      "label": "Aa 字母：A–Z 实景图 + 温柔「A, apple」"
-    },
-    {
-      "type": "module",
-      "id": "pinyin",
-      "label": "ā á 拼音：38 张形象实景照 + 四声调"
-    },
-    {
-      "type": "module",
-      "id": "english",
-      "label": "🎭 简单英语：小熊米米 & 小兔朵朵 4 大情景剧场"
-    },
-    {
-      "type": "module",
-      "id": "poetry",
-      "label": "📜 古诗词：6 首童趣暖水彩唐诗"
+      "type": "video",
+      "id": "ep3",
+      "label": "🎬 EP03《Oops! Wrong Shoes!》哎呀！穿错鞋啦！"
     }
   ],
   "history": [
+    {
+      "issue": "第 2 期",
+      "week": "2026-W49",
+      "date": "2026-12-05",
+      "headline": "重磅上新「🎬 英语小动画剧场」：小熊米米 & 小兔朵朵 3 集搞笑情景微动画",
+      "notes": "新增独立「英语小动画剧场」专区，首期上线 3 集暖水彩搞笑情景微动画，支持平滑运镜动效、中英双语/纯英字幕切换、点击任意台词跟读以及片尾核心词跟读彩蛋。",
+      "items": [
+        {
+          "type": "video",
+          "id": "ep1",
+          "label": "🎬 EP01《Where Is My Hat?》"
+        },
+        {
+          "type": "video",
+          "id": "ep2",
+          "label": "🎬 EP02《A Big, Big Sneeze!》"
+        },
+        {
+          "type": "video",
+          "id": "ep3",
+          "label": "🎬 EP03《Oops! Wrong Shoes!》"
+        }
+      ]
+    },
     {
       "issue": "第 1 期",
       "week": "2026-W49",

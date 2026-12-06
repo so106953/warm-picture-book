@@ -34,9 +34,11 @@ def step_synth_audio():
 def step_verify_assets():
     print("🔍 [2/4] 执行全站图片与音频完整性校验...")
     urls = []
-    for rel in ["js/data/books.js", "js/data/learning.js"]:
-        txt = (ROOT / rel).read_text(encoding="utf-8")
-        urls.extend(re.findall(r"assets/(?:images|audio)/[^'\"]+", txt))
+    for rel in ["js/data/books.js", "js/data/learning.js", "js/data/videos.js"]:
+        p_data = ROOT / rel
+        if p_data.exists():
+            txt = p_data.read_text(encoding="utf-8")
+            urls.extend(re.findall(r"assets/(?:images|audio)/[^'\"]+", txt))
     # 拼音四声调与头像
     for k in ["a", "o", "e", "i", "u", "v"]:
         for t in range(1, 5):
@@ -70,9 +72,10 @@ def step_bump_version():
     old_v = int(m.group(1)) if m else 1
     new_v = old_v + 1
 
-    for rel in ["index.html", "js/app.js", "js/learning.js", "js/parent.js", "js/reader.js", "js/audio.js"]:
+    for rel in ["index.html", "js/app.js", "js/learning.js", "js/parent.js", "js/reader.js", "js/audio.js", "js/video.js"]:
         p = ROOT / rel
-        p.write_text(p.read_text(encoding="utf-8").replace(f"?v={old_v}", f"?v={new_v}"), encoding="utf-8")
+        if p.exists():
+            p.write_text(p.read_text(encoding="utf-8").replace(f"?v={old_v}", f"?v={new_v}"), encoding="utf-8")
 
     sw_path = ROOT / "sw.js"
     sw_txt = sw_path.read_text(encoding="utf-8")

@@ -1,11 +1,13 @@
 // 主应用入口：分龄双馆首页（绘本馆 + 六大启蒙点读馆）、路由切换与 PWA 离线注册
 
-import { BOOKS } from './data/books.js?v=17';
-import { LEARNING_MODULES } from './data/learning.js?v=17';
-import { renderBookReader } from './reader.js?v=17';
-import { renderLearningModule } from './learning.js?v=17';
-import { initParentCorner } from './parent.js?v=17';
-import { audioEngine } from './audio.js?v=17';
+import { BOOKS } from './data/books.js?v=18';
+import { LEARNING_MODULES } from './data/learning.js?v=18';
+import { VIDEO_EPISODES } from './data/videos.js?v=18';
+import { renderBookReader } from './reader.js?v=18';
+import { renderLearningModule } from './learning.js?v=18';
+import { renderVideoTheater } from './video.js?v=18';
+import { initParentCorner } from './parent.js?v=18';
+import { audioEngine } from './audio.js?v=18';
 
 const mainEl = document.getElementById('app-main');
 const ageFilterBar = document.getElementById('age-filter-bar');
@@ -191,6 +193,37 @@ function openHome() {
       </div>
     </section>
 
+    <section aria-labelledby="heading-videos">
+      <div class="section-heading">
+        <h2 id="heading-videos">🎬 英语小动画剧场（搞笑情景微动画）</h2>
+        <span class="section-hint">小熊米米 & 小兔朵朵主演 · 每集约 45 秒 · 支持双语字幕与单句跟读</span>
+      </div>
+      <div class="books-grid">
+        ${VIDEO_EPISODES.map((ep) => {
+          const isMatch = selectedAge === 'all' || selectedAge !== '0-2';
+          return `
+            <article class="book-card video-card ${isMatch ? '' : 'dimmed'}" data-open-video="${ep.id}">
+              <div class="book-cover-wrap">
+                <img src="${ep.cover}" alt="${ep.title}" />
+                <span class="book-age-tag">${ep.episodeNo} · ${ep.duration}</span>
+                <span class="book-new-tag">🆕 ${ep.issue}</span>
+                <span class="video-play-badge" aria-hidden="true">▶</span>
+              </div>
+              <div class="book-card-body">
+                <h3>${ep.title}</h3>
+                <div class="book-card-theme">${ep.zhTitle} · ${ep.ageLabel}</div>
+                <p class="book-card-desc">${ep.summary}</p>
+                <div class="book-card-footer">
+                  <span>6 幕动画 · 📅 ${ep.addedDate}</span>
+                  <span>点击播放 →</span>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('')}
+      </div>
+    </section>
+
     <section aria-labelledby="heading-learning">
       <div class="section-heading">
         <h2 id="heading-learning">✨ 启蒙点读馆（点一下即可跟读）</h2>
@@ -230,6 +263,13 @@ function openHome() {
     });
   });
 
+  mainEl.querySelectorAll('[data-open-video]').forEach((card) => {
+    card.addEventListener('click', () => {
+      const ep = VIDEO_EPISODES.find((v) => v.id === card.dataset.openVideo);
+      if (ep) openVideo(ep);
+    });
+  });
+
   mainEl.querySelectorAll('[data-open-mod]').forEach((card) => {
     card.addEventListener('click', () => openModule(card.dataset.openMod));
   });
@@ -253,6 +293,9 @@ function openHome() {
       if (jumpType === 'book') {
         const b = BOOKS.find((item) => item.id === jumpId);
         if (b) openBook(b);
+      } else if (jumpType === 'video') {
+        const ep = VIDEO_EPISODES.find((item) => item.id === jumpId);
+        if (ep) openVideo(ep);
       } else if (jumpType === 'module') {
         openModule(jumpId);
       }
@@ -266,6 +309,17 @@ function openBook(book) {
   window.scrollTo({ top: 0, behavior: 'smooth' });
   currentCleanup = renderBookReader(mainEl, book, {
     onBack: openHome,
+    onToast: showToast
+  });
+}
+
+function openVideo(episode) {
+  clearCurrentView();
+  ageFilterBar.classList.add('hidden');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  currentCleanup = renderVideoTheater(mainEl, episode, {
+    onBack: openHome,
+    onSelectEpisode: openVideo,
     onToast: showToast
   });
 }

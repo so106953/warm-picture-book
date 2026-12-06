@@ -1,4 +1,4 @@
-const CACHE_NAME = 'warm-picture-book-v17';
+const CACHE_NAME = 'warm-picture-book-v18';
 
 self.addEventListener('install', () => {
   self.skipWaiting();
