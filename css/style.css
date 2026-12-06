@@ -308,16 +308,139 @@ body.night-mode {
   box-shadow: 0 6px 16px rgba(217, 138, 92, 0.36);
 }
 
-/* 每周上新展示条与角标 */
-.weekly-update-strip {
-  margin-top: 10px;
-  display: inline-block;
-  padding: 6px 14px;
-  border-radius: 12px;
-  background: rgba(227, 240, 232, 0.85);
-  color: #3F6D52;
+/* 每周上新展示卡、日期标识与往期归档区 */
+.weekly-update-card {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: rgba(255, 253, 248, 0.92);
+  border: 1.5px solid rgba(111, 160, 133, 0.28);
+  box-shadow: 0 4px 16px rgba(96, 72, 52, 0.06);
+}
+
+.weekly-update-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.weekly-date-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: var(--accent-sage-soft);
+  color: #366349;
+  font-size: 12.5px;
+  font-weight: 800;
+}
+
+.weekly-archive-btn {
+  border: 1.5px solid rgba(130, 105, 80, 0.22);
+  background: var(--bg-paper);
+  color: var(--ink-primary);
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.weekly-archive-btn:hover {
+  background: var(--bg-paper-deep);
+}
+
+.weekly-headline {
+  font-size: 14.5px;
+  font-weight: 800;
+  color: var(--ink-primary);
+  margin-bottom: 8px;
+}
+
+.weekly-items-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.weekly-item-tag {
+  border: 1px solid rgba(130, 105, 80, 0.16);
+  background: #FAF6EE;
+  color: var(--ink-secondary);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.weekly-item-tag:hover {
+  background: var(--accent-warm-soft);
+  border-color: rgba(217, 138, 92, 0.4);
+  color: var(--ink-primary);
+}
+
+.archive-panel {
+  background: var(--bg-card);
+  border: 1.5px solid rgba(130, 105, 80, 0.14);
+  border-radius: var(--radius-xl);
+  padding: 20px 24px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-soft);
+}
+
+.archive-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.archive-issue-card {
+  background: var(--bg-paper);
+  border-radius: 18px;
+  padding: 16px 18px;
+  border: 1px solid rgba(130, 105, 80, 0.12);
+}
+
+.archive-issue-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.archive-issue-badge {
+  font-size: 12px;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--accent-warm-soft);
+  color: var(--accent-warm);
+}
+
+.archive-issue-date {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink-secondary);
+}
+
+.archive-issue-title {
+  margin: 0 0 6px;
+  font-size: 16px;
+  color: var(--ink-primary);
+}
+
+.archive-issue-notes {
+  margin: 0 0 10px;
   font-size: 13px;
-  border: 1px solid rgba(111, 160, 133, 0.25);
+  color: var(--ink-secondary);
 }
 
 .book-new-tag {

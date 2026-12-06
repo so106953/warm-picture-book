@@ -1,20 +1,123 @@
 {
+  "latestDate": "2026-12-05",
+  "latestIssue": "第 1 期",
   "currentWeek": "2026-W49",
-  "updatedAt": "2026-12-05",
   "headline": "首期上线：3 本全水彩精绘绘本 + 六大实景与情景点读模块",
   "newBookIds": [
+    "book1",
     "book2",
     "book3"
   ],
   "newModuleIds": [
+    "pictures",
+    "characters",
+    "alphabet",
+    "pinyin",
     "english",
     "poetry"
   ],
+  "latestItems": [
+    {
+      "type": "book",
+      "id": "book1",
+      "label": "📖 绘本《谁在轻轻说话？》（0–2岁）"
+    },
+    {
+      "type": "book",
+      "id": "book2",
+      "label": "📖 绘本《小熊的晚安枕头》（2–4岁主打）"
+    },
+    {
+      "type": "book",
+      "id": "book3",
+      "label": "📖 绘本《云朵邮递员》（4–6岁）"
+    },
+    {
+      "type": "module",
+      "id": "pictures",
+      "label": "🐾 认图：24 张高清自然光实景照"
+    },
+    {
+      "type": "module",
+      "id": "characters",
+      "label": "字 认字：24 个田字格汉字 + 关联实景图"
+    },
+    {
+      "type": "module",
+      "id": "alphabet",
+      "label": "Aa 字母：A–Z 实景图 + 温柔「A, apple」"
+    },
+    {
+      "type": "module",
+      "id": "pinyin",
+      "label": "ā á 拼音：38 张形象实景照 + 四声调"
+    },
+    {
+      "type": "module",
+      "id": "english",
+      "label": "🎭 简单英语：小熊米米 & 小兔朵朵 4 大情景剧场"
+    },
+    {
+      "type": "module",
+      "id": "poetry",
+      "label": "📜 古诗词：6 首童趣暖水彩唐诗"
+    }
+  ],
   "history": [
     {
+      "issue": "第 1 期",
       "week": "2026-W49",
       "date": "2026-12-05",
-      "notes": "完成 3 本绘本全套 25 页无水印同主角水彩精绘，升级认图/认字/字母/拼音实景图、小熊米米&小兔朵朵情景英语对话剧场、6 首童趣暖水彩古诗词。"
+      "headline": "首期上线：3 本全水彩精绘绘本 + 六大实景与情景点读模块",
+      "notes": "完成 3 本绘本全套 25 页无水印同主角水彩精绘，升级认图/认字/字母/拼音实景图、小熊米米&小兔朵朵情景英语对话剧场、6 首童趣暖水彩古诗词，并支持全站 A4 PDF 打印。",
+      "items": [
+        {
+          "type": "book",
+          "id": "book1",
+          "label": "📖 《谁在轻轻说话？》（0–2岁）"
+        },
+        {
+          "type": "book",
+          "id": "book2",
+          "label": "📖 《小熊的晚安枕头》（2–4岁）"
+        },
+        {
+          "type": "book",
+          "id": "book3",
+          "label": "📖 《云朵邮递员》（4–6岁）"
+        },
+        {
+          "type": "module",
+          "id": "pictures",
+          "label": "🐾 认图（24 张实景）"
+        },
+        {
+          "type": "module",
+          "id": "characters",
+          "label": "字 认字（24 字图文对照）"
+        },
+        {
+          "type": "module",
+          "id": "alphabet",
+          "label": "Aa 字母（A–Z 温柔跟读）"
+        },
+        {
+          "type": "module",
+          "id": "pinyin",
+          "label": "ā á 拼音（声韵母+四声调）"
+        },
+        {
+          "type": "module",
+          "id": "english",
+          "label": "🎭 简单英语（4 组情景对话）"
+        },
+        {
+          "type": "module",
+          "id": "poetry",
+          "label": "📜 古诗词（6 首童趣唐诗）"
+        }
+      ]
     }
-  ]
+  ],
+  "updatedAt": "2026-12-05"
 }

@@ -1,11 +1,11 @@
 // 主应用入口：分龄双馆首页（绘本馆 + 六大启蒙点读馆）、路由切换与 PWA 离线注册
 
-import { BOOKS } from './data/books.js?v=16';
-import { LEARNING_MODULES } from './data/learning.js?v=16';
-import { renderBookReader } from './reader.js?v=16';
-import { renderLearningModule } from './learning.js?v=16';
-import { initParentCorner } from './parent.js?v=16';
-import { audioEngine } from './audio.js?v=16';
+import { BOOKS } from './data/books.js?v=17';
+import { LEARNING_MODULES } from './data/learning.js?v=17';
+import { renderBookReader } from './reader.js?v=17';
+import { renderLearningModule } from './learning.js?v=17';
+import { initParentCorner } from './parent.js?v=17';
+import { audioEngine } from './audio.js?v=17';
 
 const mainEl = document.getElementById('app-main');
 const ageFilterBar = document.getElementById('age-filter-bar');
@@ -15,7 +15,17 @@ const toastContainer = document.getElementById('toast-container');
 let selectedAge = 'all'; // 'all' | '0-2' | '2-4' | '4-6'
 let currentCleanup = null;
 let parentCornerApi = null;
-let weeklyRelease = { currentWeek: '', updatedAt: '', headline: '', newBookIds: [], newModuleIds: [] };
+let weeklyRelease = {
+  latestDate: '',
+  latestIssue: '',
+  currentWeek: '',
+  headline: '',
+  newBookIds: [],
+  newModuleIds: [],
+  latestItems: [],
+  history: []
+};
+let archiveExpanded = false;
 
 async function loadWeeklyRelease() {
   try {
@@ -63,7 +73,32 @@ function openHome() {
         <p>${ageSubtitleMap[selectedAge]}</p>
         ${
           weeklyRelease.headline
-            ? `<div class="weekly-update-strip">🆕 <strong>${weeklyRelease.currentWeek} 本周上新</strong> · ${weeklyRelease.headline}</div>`
+            ? `
+          <div class="weekly-update-card">
+            <div class="weekly-update-top">
+              <span class="weekly-date-pill">📅 最新更新：${weeklyRelease.latestDate || weeklyRelease.updatedAt || ''} · ${weeklyRelease.latestIssue || weeklyRelease.currentWeek}</span>
+              <button id="btn-toggle-archive" class="weekly-archive-btn">
+                📚 ${archiveExpanded ? '收起往期归档' : `查看往期归档（共 ${(weeklyRelease.history || []).length} 期 · 永不覆盖）`}
+              </button>
+            </div>
+            <div class="weekly-headline">${weeklyRelease.headline}</div>
+            ${
+              (weeklyRelease.latestItems || []).length
+                ? `
+              <div class="weekly-items-row">
+                ${weeklyRelease.latestItems
+                  .map(
+                    (it) => `
+                  <button class="weekly-item-tag" data-jump-type="${it.type}" data-jump-id="${it.id}">${it.label}</button>
+                `
+                  )
+                  .join('')}
+              </div>
+            `
+                : ''
+            }
+          </div>
+        `
             : ''
         }
         <div class="hero-badges">
@@ -74,6 +109,50 @@ function openHome() {
         </div>
       </div>
     </section>
+
+    ${
+      archiveExpanded && (weeklyRelease.history || []).length
+        ? `
+      <section class="archive-panel" aria-label="往期内容归档">
+        <div class="section-heading" style="margin-top:4px;">
+          <h2>📚 往期更新归档（按日期归类 · 永久保留）</h2>
+          <span class="section-hint">所有往期绘本与启蒙内容均完整保留，点击任意条目可直接重温</span>
+        </div>
+        <div class="archive-timeline">
+          ${weeklyRelease.history
+            .map(
+              (entry, idx) => `
+            <article class="archive-issue-card">
+              <div class="archive-issue-head">
+                <span class="archive-issue-badge">${idx === 0 ? '🆕 最新' : '📁 往期'} · ${entry.issue || entry.week}</span>
+                <span class="archive-issue-date">📅 ${entry.date}</span>
+              </div>
+              <h3 class="archive-issue-title">${entry.headline || entry.notes}</h3>
+              ${entry.notes && entry.headline ? `<p class="archive-issue-notes">${entry.notes}</p>` : ''}
+              ${
+                (entry.items || []).length
+                  ? `
+                <div class="weekly-items-row">
+                  ${entry.items
+                    .map(
+                      (it) => `
+                    <button class="weekly-item-tag" data-jump-type="${it.type}" data-jump-id="${it.id}">${it.label}</button>
+                  `
+                    )
+                    .join('')}
+                </div>
+              `
+                  : ''
+              }
+            </article>
+          `
+            )
+            .join('')}
+        </div>
+      </section>
+    `
+        : ''
+    }
 
     <section aria-labelledby="heading-books">
       <div class="section-heading">
@@ -102,7 +181,7 @@ function openHome() {
                 <div class="book-card-theme">${book.theme}</div>
                 <p class="book-card-desc">${book.description}</p>
                 <div class="book-card-footer">
-                  <span>共 ${book.pages.length} 页 · 温柔有声共读</span>
+                  <span>共 ${book.pages.length} 页${book.addedDate ? ` · 📅 ${book.addedDate}` : ''}</span>
                   <span>开始阅读 →</span>
                 </div>
               </div>
@@ -159,6 +238,26 @@ function openHome() {
   if (heroPrintBtn && parentCornerApi) {
     heroPrintBtn.addEventListener('click', () => parentCornerApi.openParentModal());
   }
+
+  const toggleArchiveBtn = mainEl.querySelector('#btn-toggle-archive');
+  if (toggleArchiveBtn) {
+    toggleArchiveBtn.addEventListener('click', () => {
+      archiveExpanded = !archiveExpanded;
+      openHome();
+    });
+  }
+
+  mainEl.querySelectorAll('[data-jump-type]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const { jumpType, jumpId } = btn.dataset;
+      if (jumpType === 'book') {
+        const b = BOOKS.find((item) => item.id === jumpId);
+        if (b) openBook(b);
+      } else if (jumpType === 'module') {
+        openModule(jumpId);
+      }
+    });
+  });
 }
 
 function openBook(book) {

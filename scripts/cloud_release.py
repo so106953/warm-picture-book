@@ -43,6 +43,10 @@ def process_due_packs() -> bool:
     releases = json.loads(RELEASES_PATH.read_text(encoding="utf-8"))
     for p, data in due:
         week_label = data.get("week") or datetime.date.today().strftime("%Y-W%V")
+        next_issue_num = len(releases.get("history", [])) + 1
+        issue_label = data.get("issue") or f"第 {next_issue_num} 期"
+        releases["latestDate"] = today
+        releases["latestIssue"] = issue_label
         releases["currentWeek"] = week_label
         releases["updatedAt"] = today
         if data.get("headline"):
@@ -51,16 +55,22 @@ def process_due_packs() -> bool:
             releases["newBookIds"] = data["newBookIds"]
         if data.get("newModuleIds"):
             releases["newModuleIds"] = data["newModuleIds"]
+        if data.get("items"):
+            releases["latestItems"] = data["items"]
+        # 严格只追加到 history 归档，永不覆盖或删除往期内容
         releases.setdefault("history", []).insert(
             0,
             {
+                "issue": issue_label,
                 "week": week_label,
                 "date": today,
+                "headline": data.get("headline") or f"{issue_label} 内容上新",
                 "notes": data.get("notes") or data.get("headline") or f"云端定时发布 {p.name}",
+                "items": data.get("items") or [],
             },
         )
         shutil.move(str(p), str(PUBLISHED_DIR / p.name))
-        print(f"📦 已解锁并归档内容包：{p.name}")
+        print(f"📦 已解锁并归档内容包：{p.name} -> {issue_label} ({today})")
 
     RELEASES_PATH.write_text(json.dumps(releases, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return True
