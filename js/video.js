@@ -1,9 +1,9 @@
 // 🎬 暖水彩「动态微剧场」播放器引擎
 // 支持：自动连播 + 平滑运镜/弹跳/摇晃/喷嚏动效 + 中英双语/纯英/隐藏字幕切换 + 点击台词跟读 + 片尾核心词跟读彩蛋
 
-import { VIDEO_EPISODES } from './data/videos.js?v=20';
-import { renderCartoonStageSVG } from './cartoon-stage.js?v=20';
-import { audioEngine } from './audio.js?v=20';
+import { VIDEO_EPISODES } from './data/videos.js?v=21';
+import { renderCartoonStageSVG } from './cartoon-stage.js?v=21';
+import { audioEngine } from './audio.js?v=21';
 
 export function renderVideoTheater(container, episode, { onBack, onSelectEpisode, onToast }) {
   let sceneIndex = 0;
