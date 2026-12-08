@@ -1,0 +1,69 @@
+{
+  "publishDate": "2026-12-12",
+  "issue": "第 4 期",
+  "week": "2026-W50",
+  "headline": "第 4 期上新：认图+4 音乐与玩具卡、认字+4 启蒙汉字、简单英语+音乐派对对话与 4 词卡、古诗词+《池上》！",
+  "notes": "严格只增不删：认图新增小提琴/木琴/悠悠球/大树 4 张实景卡；认字新增果/星/车/船 4 字；简单英语新增米米&朵朵《音乐小派对》情景对话与 Violin/Star/Flower/Rainbow 4 词卡；古诗词新增唐·白居易《池上》。",
+  "newBookIds": [],
+  "newModuleIds": ["pictures", "characters", "english", "poetry"],
+  "items": [
+    { "type": "module", "id": "pictures", "label": "🐾 认图 +4：小提琴、木琴、悠悠球、大树" },
+    { "type": "module", "id": "characters", "label": "字 认字 +4：果、星、车、船" },
+    { "type": "module", "id": "english", "label": "🎭 简单英语：《音乐小派对》对话 + 4 词卡" },
+    { "type": "module", "id": "poetry", "label": "📜 古诗词：唐·白居易《池上》" }
+  ],
+  "payload": {
+    "pictures": [
+      { "id": "pic_violin", "category": "日常生活", "name": "小提琴", "pinyin": "xiǎo tí qín", "emoji": "🎻", "image": "assets/images/cards/alpha_v.jpg", "color": "#FDEBD0", "speakText": "小提琴，拉出好听的音乐", "audio": "assets/audio/learning/pic_violin.mp3", "soundType": "chime" },
+      { "id": "pic_xylophone", "category": "日常生活", "name": "彩虹木琴", "pinyin": "mù qín", "emoji": "🎵", "image": "assets/images/cards/alpha_x.jpg", "color": "#FEF9E7", "speakText": "彩虹木琴，叮叮咚咚真好听", "audio": "assets/audio/learning/pic_xylophone.mp3", "soundType": "windchime" },
+      { "id": "pic_yoyo", "category": "日常生活", "name": "悠悠球", "pinyin": "yōu yōu qiú", "emoji": "🪀", "image": "assets/images/cards/alpha_y.jpg", "color": "#FDEDEC", "speakText": "悠悠球，上上下下转圈圈", "audio": "assets/audio/learning/pic_yoyo.mp3", "soundType": "pop" },
+      { "id": "pic_tree", "category": "大自然", "name": "大树", "pinyin": "dà shù", "emoji": "🌳", "image": "assets/images/cards/alpha_t.jpg", "color": "#D4EFDF", "speakText": "大树，绿油油的大树乘凉啦", "audio": "assets/audio/learning/pic_tree.mp3", "soundType": "rustle" }
+    ],
+    "characters": [
+      { "id": "char_guo", "char": "果", "pinyin": "guǒ", "emoji": "🍎", "image": "assets/images/pictures/pic_apple.jpg", "words": "水果 · 苹果", "hint": "挂在树上的甜甜果子", "speakText": "果，水果的果，吃苹果", "audio": "assets/audio/learning/char_guo.mp3" },
+      { "id": "char_xing", "char": "星", "pinyin": "xīng", "emoji": "⭐", "image": "assets/images/pictures/pic_star.jpg", "words": "星星 · 星空", "hint": "夜空一闪一闪的小星星", "speakText": "星，星星的星，亮晶晶", "audio": "assets/audio/learning/char_xing.mp3" },
+      { "id": "char_che", "char": "车", "pinyin": "chē", "emoji": "🚗", "image": "assets/images/pictures/pic_car.jpg", "words": "小车 · 汽车", "hint": "有圆圆轮子的小汽车", "speakText": "车，汽车的车，嘀嘀嘀", "audio": "assets/audio/learning/char_che.mp3" },
+      { "id": "char_chuan", "char": "船", "pinyin": "chuán", "emoji": "⛵", "image": "assets/images/pictures/pic_ship.jpg", "words": "小船 · 轮船", "hint": "在水面上飘呀飘的小船", "speakText": "船，小船的船，划小船", "audio": "assets/audio/learning/char_chuan.mp3" }
+    ],
+    "englishScenes": [
+      {
+        "id": "scene_music",
+        "title": "🎵 音乐小派对 · 森林舞台（第 4 期上新）",
+        "bgGradient": "linear-gradient(135deg, #FEF6E4 0%, #F4ECFB 100%)",
+        "accent": "#7A5FA8",
+        "turns": [
+          { "id": "en_p_sing", "speaker": "mimi", "speakerName": "小熊米米", "en": "Let's sing a happy song!", "zh": "我们一起唱首快乐的歌吧！", "audio": "assets/audio/learning/en_p_sing.mp3" },
+          { "id": "en_p_great", "speaker": "duoduo", "speakerName": "小兔朵朵", "en": "Great! One, two, three!", "zh": "太棒了！一、二、三！", "audio": "assets/audio/learning/en_p_great.mp3" }
+        ]
+      }
+    ],
+    "englishWords": [
+      { "id": "en_star", "category": "自然", "en": "Star", "zh": "星星", "emoji": "⭐", "image": "assets/images/pictures/pic_star.jpg", "speakText": "Star", "audio": "assets/audio/learning/en_star.mp3" },
+      { "id": "en_flower", "category": "自然", "en": "Flower", "zh": "花朵", "emoji": "🌸", "image": "assets/images/pictures/pic_flower.jpg", "speakText": "Flower", "audio": "assets/audio/learning/en_flower.mp3" },
+      { "id": "en_rainbow", "category": "自然", "en": "Rainbow", "zh": "彩虹", "emoji": "🌈", "image": "assets/images/pictures/pic_rainbow.jpg", "speakText": "Rainbow", "audio": "assets/audio/learning/en_rainbow.mp3" },
+      { "id": "en_zebra", "category": "动物", "en": "Zebra", "zh": "斑马", "emoji": "🦓", "image": "assets/images/cards/alpha_z.jpg", "speakText": "Zebra", "audio": "assets/audio/learning/en_zebra.mp3" }
+    ],
+    "englishPhrases": [
+      { "id": "en_p_sing", "en": "Let's sing a happy song!", "zh": "我们一起唱首快乐的歌吧！", "emoji": "🎤", "speakText": "Let's sing a happy song!", "audio": "assets/audio/learning/en_p_sing.mp3" },
+      { "id": "en_p_great", "en": "Great! One, two, three!", "zh": "太棒了！一、二、三！", "emoji": "🎶", "speakText": "Great! One, two, three!", "audio": "assets/audio/learning/en_p_great.mp3" }
+    ],
+    "poems": [
+      {
+        "id": "poem_chi_shang",
+        "title": "池上",
+        "dynasty": "唐",
+        "author": "白居易",
+        "image": "assets/images/book3/page7.jpg",
+        "fullAudio": "assets/audio/learning/poem_chi_shang_full.mp3",
+        "fullSpeakText": "池上，唐，白居易。小娃撑小艇，偷采白莲回。不解藏踪迹，浮萍一道开。",
+        "story": "一个可爱的小朋友悄悄划着小木船去池塘里采了一朵大白莲，他以为没人发现呢，可小船划过水面，把绿绿的浮萍分开了一条长长的小路，大家都笑啦！",
+        "lines": [
+          { "id": "poem_chi_shang_1", "text": "小娃撑小艇，", "pinyin": "xiǎo wá chēng xiǎo tǐng，", "audio": "assets/audio/learning/poem_chi_shang_1.mp3" },
+          { "id": "poem_chi_shang_2", "text": "偷采白莲回。", "pinyin": "tōu cǎi bái lián huí。", "audio": "assets/audio/learning/poem_chi_shang_2.mp3" },
+          { "id": "poem_chi_shang_3", "text": "不解藏踪迹，", "pinyin": "bù jiě cáng zōng jì，", "audio": "assets/audio/learning/poem_chi_shang_3.mp3" },
+          { "id": "poem_chi_shang_4", "text": "浮萍一道开。", "pinyin": "fú píng yī dào kāi。", "audio": "assets/audio/learning/poem_chi_shang_4.mp3" }
+        ]
+      }
+    ]
+  }
+}

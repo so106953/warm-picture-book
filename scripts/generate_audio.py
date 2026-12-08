@@ -58,9 +58,9 @@ def parse_learning_tasks():
     text = (ROOT / "js/data/learning.js").read_text(encoding="utf-8")
     tasks = []
 
-    # 匹配带有 speakText 和 audio 的条目
+    # 匹配带有 speakText 和 audio 的条目（兼容单引号 JS 对象与双引号 JSON 对象）
     pattern = re.compile(
-        r"id:\s*'([^']+)'[^}]*?speakText:\s*(?:'([^']+)'|\"([^\"]+)\")[^}]*?audio:\s*'([^']+)'",
+        r"""["']?id["']?:\s*['"]([^'"]+)['"][^}]*?["']?speakText["']?:\s*(?:'([^']+)'|"([^"]+)")[^}]*?["']?audio["']?:\s*['"]([^'"]+)['"]""",
         re.S
     )
     for m in pattern.finditer(text):
@@ -72,9 +72,9 @@ def parse_learning_tasks():
         rate = EN_RATE if is_en else ZH_RATE
         tasks.append((audio_path, speak_text, voice, rate))
 
-    # 匹配古诗单句
+    # 匹配古诗单句（兼容单引号与双引号）
     line_pattern = re.compile(
-        r"id:\s*'(poem_[^']+)'[^}]*?text:\s*'([^']+)'[^}]*?audio:\s*'([^']+)'",
+        r"""["']?id["']?:\s*['"](poem_[^'"]+)['"][^}]*?["']?text["']?:\s*['"]([^'"]+)['"][^}]*?["']?audio["']?:\s*['"]([^'"]+)['"]""",
         re.S
     )
     for m in line_pattern.finditer(text):
@@ -88,6 +88,7 @@ def parse_learning_tasks():
         ("assets/audio/learning/poem_min_nong_full.mp3", "悯农，唐，李绅。锄禾日当午，汗滴禾下土。谁知盘中餐，粒粒皆辛苦。"),
         ("assets/audio/learning/poem_hua_full.mp3", "画，唐，王维。远看山有色，近听水无声。春去花还在，人来鸟不惊。"),
         ("assets/audio/learning/poem_deng_guan_que_lou_full.mp3", "登鹳雀楼，唐，王之涣。白日依山尽，黄河入海流。欲穷千里目，更上一层楼。"),
+        ("assets/audio/learning/poem_feng_full.mp3", "风，唐，李峤。解落三秋叶，能开二月花。过江千尺浪，入竹万竿斜。"),
     ]
     for path, content in poems_full:
         tasks.append((path, content, ZH_VOICE, "-15%"))

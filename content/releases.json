@@ -1,69 +1,67 @@
 {
-  "latestDate": "2026-12-05",
-  "latestIssue": "第 1 期",
-  "currentWeek": "2026-W49",
-  "headline": "首期上线：3 本全水彩精绘绘本 + 六大实景与情景点读模块（全部无水印、支持 A4 打印）",
-  "newBookIds": [
-    "book1",
-    "book2",
-    "book3"
-  ],
+  "latestDate": "2026-12-08",
+  "latestIssue": "第 2 期",
+  "currentWeek": "2026-W50",
+  "headline": "第 2 期上新：认图+4 动物实景卡、认字+4 高频汉字、简单英语+森林野餐情景对话与 4 词卡、古诗词+《风》！",
+  "newBookIds": [],
   "newModuleIds": [
     "pictures",
     "characters",
-    "alphabet",
-    "pinyin",
     "english",
     "poetry"
   ],
   "latestItems": [
     {
-      "type": "book",
-      "id": "book1",
-      "label": "📖 《谁在轻轻说话？》（0–2岁）"
-    },
-    {
-      "type": "book",
-      "id": "book2",
-      "label": "📖 《小熊的晚安枕头》（2–4岁）"
-    },
-    {
-      "type": "book",
-      "id": "book3",
-      "label": "📖 《云朵邮递员》（4–6岁）"
-    },
-    {
       "type": "module",
       "id": "pictures",
-      "label": "🐾 认图（24 张实景）"
+      "label": "🐾 认图上新：大象、熊猫、狮子、斑马（24→28 张）"
     },
     {
       "type": "module",
       "id": "characters",
-      "label": "字 认字（24 字图文对照）"
-    },
-    {
-      "type": "module",
-      "id": "alphabet",
-      "label": "Aa 字母（A–Z 温柔跟读）"
-    },
-    {
-      "type": "module",
-      "id": "pinyin",
-      "label": "ā á 拼音（声韵母+四声调）"
+      "label": "字 认字上新：耳、风、树、伞（24→28 字）"
     },
     {
       "type": "module",
       "id": "english",
-      "label": "🎭 简单英语（4 组情景对话）"
+      "label": "🎭 简单英语上新：《森林野餐》情景对话 + 4 词卡"
     },
     {
       "type": "module",
       "id": "poetry",
-      "label": "📜 古诗词（6 首童趣唐诗）"
+      "label": "📜 古诗词上新：唐·李峤《风》（逐句+整首朗诵）"
     }
   ],
   "history": [
+    {
+      "issue": "第 2 期",
+      "week": "2026-W50",
+      "date": "2026-12-08",
+      "headline": "第 2 期全模块增量上新：动物认图、生活认字、森林野餐英语对话与唐诗《风》",
+      "notes": "严格只增不删：认图新增大象/熊猫/狮子/斑马 4 张实景卡；认字新增耳/风/树/伞 4 字；简单英语新增米米&朵朵《森林野餐》情景对话与 Panda/Elephant/Tree/Umbrella 4 词卡；古诗词新增唐诗《风》。",
+      "items": [
+        {
+          "type": "module",
+          "id": "pictures",
+          "label": "🐾 认图 +4：大象、熊猫、狮子、斑马"
+        },
+        {
+          "type": "module",
+          "id": "characters",
+          "label": "字 认字 +4：耳、风、树、伞"
+        },
+        {
+          "type": "module",
+          "id": "english",
+          "label": "🎭 简单英语：《森林野餐》对话 + 4 词卡"
+        },
+        {
+          "type": "module",
+          "id": "poetry",
+          "label": "📜 古诗词：唐·李峤《风》"
+        }
+      ]
+    },
     {
       "issue": "第 1 期",
       "week": "2026-W49",
@@ -119,5 +117,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-05"
+  "updatedAt": "2026-12-08"
 }

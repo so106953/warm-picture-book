@@ -19,7 +19,7 @@ export const LEARNING_MODULES = [
     accent: '#C97B4B',
     icon: '🐾',
     badge: '0–4 岁推荐',
-    description: '24 张柔和认知卡，点一下听标准名称与趣味短句'
+    description: '28 张柔和认知卡，点一下听标准名称与趣味短句'
   },
   {
     id: 'characters',
@@ -31,7 +31,7 @@ export const LEARNING_MODULES = [
     accent: '#B88435',
     icon: '字',
     badge: '2–6 岁推荐',
-    description: '24 个启蒙大汉字，带拼音、组词与象形小插画'
+    description: '28 个启蒙大汉字，带拼音、组词与实景联想小图'
   },
   {
     id: 'alphabet',
@@ -67,7 +67,7 @@ export const LEARNING_MODULES = [
     accent: '#7A5FA8',
     icon: 'Hi',
     badge: '2–6 岁推荐',
-    description: '24 个生活词汇 + 8 句日常问候，温和英文女声跟读'
+    description: '5 组情景卡通对话 + 22 个生活词卡，温和语音跟读'
   },
   {
     id: 'poetry',
@@ -79,7 +79,7 @@ export const LEARNING_MODULES = [
     accent: '#B55B67',
     icon: '诗',
     badge: '3–6 岁推荐',
-    description: '6 首经典启蒙唐诗，配水彩意境画，支持逐句点读'
+    description: '7 首经典启蒙唐诗，配水彩意境画，支持逐句点读'
   }
 ];
 
@@ -112,7 +112,12 @@ export const PICTURE_CARDS = [
   { id: 'pic_train', category: '交通工具', name: '小火车', pinyin: 'xiǎo huǒ chē', emoji: '🚂', image: 'assets/images/pictures/pic_train.jpg', color: '#D4EFDF', speakText: '小火车，呜呜呜，咔嚓咔嚓', audio: 'assets/audio/learning/pic_train.mp3', soundType: 'wood' },
   { id: 'pic_plane', category: '交通工具', name: '飞机', pinyin: 'fēi jī', emoji: '✈️', image: 'assets/images/pictures/pic_plane.jpg', color: '#EBF5FB', speakText: '飞机，飞上蓝天啦', audio: 'assets/audio/learning/pic_plane.mp3', soundType: 'sparkle' },
   { id: 'pic_ship', category: '交通工具', name: '轮船', pinyin: 'lún chuán', emoji: '⛵', image: 'assets/images/pictures/pic_ship.jpg', color: '#D1F2EB', speakText: '轮船，在大海上航行', audio: 'assets/audio/learning/pic_ship.mp3', soundType: 'drop' },
-  { id: 'pic_bike', category: '交通工具', name: '自行车', pinyin: 'zì xíng chē', emoji: '🚲', image: 'assets/images/pictures/pic_bike.jpg', color: '#FDEBD0', speakText: '自行车，叮铃铃', audio: 'assets/audio/learning/pic_bike.mp3', soundType: 'windchime' }
+  { id: 'pic_bike', category: '交通工具', name: '自行车', pinyin: 'zì xíng chē', emoji: '🚲', image: 'assets/images/pictures/pic_bike.jpg', color: '#FDEBD0', speakText: '自行车，叮铃铃', audio: 'assets/audio/learning/pic_bike.mp3', soundType: 'windchime' },
+  // 第 2 期新增（2026-12-08）
+  { id: 'pic_elephant', category: '小动物', name: '大象', pinyin: 'dà xiàng', emoji: '🐘', image: 'assets/images/cards/alpha_e.jpg', color: '#E8EEF5', speakText: '大象，长长的鼻子喷水啦', audio: 'assets/audio/learning/pic_elephant.mp3', soundType: 'pop', addedDate: '2026-12-08', issue: '第 2 期' },
+  { id: 'pic_panda', category: '小动物', name: '熊猫', pinyin: 'xióng māo', emoji: '🐼', image: 'assets/images/cards/alpha_p.jpg', color: '#EAF4EC', speakText: '熊猫，圆滚滚爱吃竹子', audio: 'assets/audio/learning/pic_panda.mp3', soundType: 'giggle', addedDate: '2026-12-08', issue: '第 2 期' },
+  { id: 'pic_lion', category: '小动物', name: '狮子', pinyin: 'shī zi', emoji: '🦁', image: 'assets/images/cards/alpha_l.jpg', color: '#FEF5E7', speakText: '狮子，威风的大狮子', audio: 'assets/audio/learning/pic_lion.mp3', soundType: 'pop', addedDate: '2026-12-08', issue: '第 2 期' },
+  { id: 'pic_zebra', category: '小动物', name: '斑马', pinyin: 'bān mǎ', emoji: '🦓', image: 'assets/images/cards/alpha_z.jpg', color: '#F4F6F7', speakText: '斑马，黑白条纹跑得快', audio: 'assets/audio/learning/pic_zebra.mp3', soundType: 'sparkle', addedDate: '2026-12-08', issue: '第 2 期' }
 ];
 
 // 2. 认字模块（24个高频启蒙汉字，搭配真实关联事物实景小图帮助联想理解）
@@ -140,7 +145,12 @@ export const CHARACTER_CARDS = [
   { id: 'char_ba', char: '爸', pinyin: 'bà', emoji: '👨', image: 'assets/images/cards/py_b.jpg', words: '爸爸', hint: '温暖强壮的爸爸', speakText: '爸，爸爸的爸', audio: 'assets/audio/learning/char_ba.mp3' },
   { id: 'char_ma', char: '妈', pinyin: 'mā', emoji: '👩', image: 'assets/images/cards/py_m.jpg', words: '妈妈', hint: '温柔爱你的妈妈', speakText: '妈，妈妈的妈', audio: 'assets/audio/learning/char_ma.mp3' },
   { id: 'char_ai', char: '爱', pinyin: 'ài', emoji: '❤️', image: 'assets/images/cards/py_ai.jpg', words: '爱心 · 我爱你', hint: '满满的温暖和爱', speakText: '爱，爱心的爱，我爱你', audio: 'assets/audio/learning/char_ai.mp3' },
-  { id: 'char_jia', char: '家', pinyin: 'jiā', emoji: '🏠', image: 'assets/images/chars/char_jia.jpg', words: '回家 · 温暖的家', hint: '有屋顶的温暖小家', speakText: '家，回家的家，温暖的家', audio: 'assets/audio/learning/char_jia.mp3' }
+  { id: 'char_jia', char: '家', pinyin: 'jiā', emoji: '🏠', image: 'assets/images/chars/char_jia.jpg', words: '回家 · 温暖的家', hint: '有屋顶的温暖小家', speakText: '家，回家的家，温暖的家', audio: 'assets/audio/learning/char_jia.mp3' },
+  // 第 2 期新增（2026-12-08）
+  { id: 'char_er', char: '耳', pinyin: 'ěr', emoji: '👂', image: 'assets/images/cards/py_er.jpg', words: '耳朵 · 听一听', hint: '像弯弯的小耳朵', speakText: '耳，耳朵的耳，听一听', audio: 'assets/audio/learning/char_er.mp3', addedDate: '2026-12-08', issue: '第 2 期' },
+  { id: 'char_feng', char: '风', pinyin: 'fēng', emoji: '🪁', image: 'assets/images/cards/alpha_k.jpg', words: '微风 · 风筝', hint: '吹起风筝的温柔微风', speakText: '风，微风的风，放风筝', audio: 'assets/audio/learning/char_feng.mp3', addedDate: '2026-12-08', issue: '第 2 期' },
+  { id: 'char_shu', char: '树', pinyin: 'shù', emoji: '🌳', image: 'assets/images/cards/alpha_t.jpg', words: '大树 · 树叶', hint: '绿油油的大树', speakText: '树，大树的树，绿树叶', audio: 'assets/audio/learning/char_shu.mp3', addedDate: '2026-12-08', issue: '第 2 期' },
+  { id: 'char_san', char: '伞', pinyin: 'sǎn', emoji: '☂️', image: 'assets/images/cards/alpha_u.jpg', words: '雨伞 · 小花伞', hint: '像撑开的圆圆雨伞', speakText: '伞，雨伞的伞，打小花伞', audio: 'assets/audio/learning/char_san.mp3', addedDate: '2026-12-08', issue: '第 2 期' }
 ];
 
 // 3. 字母模块（完整 A-Z 26 个英文字母，高清真实生活照片 + 绘本同款温柔女声「A, apple」格式）
@@ -328,6 +338,32 @@ export const ENGLISH_DATA = {
           audio: 'assets/audio/learning/en_p_bye.mp3'
         }
       ]
+    },
+    {
+      id: 'scene_picnic',
+      title: '🍓 森林野餐 · 甜甜水果盘（第 2 期上新）',
+      bgGradient: 'linear-gradient(135deg, #FFF3E8 0%, #F4F9EC 100%)',
+      accent: '#C97B4B',
+      addedDate: '2026-12-08',
+      issue: '第 2 期',
+      turns: [
+        {
+          id: 'en_p_like_apple',
+          speaker: 'mimi',
+          speakerName: '小熊米米',
+          en: 'I like apples!',
+          zh: '我喜欢吃苹果！',
+          audio: 'assets/audio/learning/en_p_like_apple.mp3'
+        },
+        {
+          id: 'en_p_here_you_are',
+          speaker: 'duoduo',
+          speakerName: '小兔朵朵',
+          en: 'Yummy! Here you are!',
+          zh: '真好吃！给你一个！',
+          audio: 'assets/audio/learning/en_p_here_you_are.mp3'
+        }
+      ]
     }
   ],
   words: [
@@ -348,7 +384,12 @@ export const ENGLISH_DATA = {
     { id: 'en_banana', category: '食物', en: 'Banana', zh: '香蕉', emoji: '🍌', image: 'assets/images/pictures/pic_banana.jpg', speakText: 'Banana', audio: 'assets/audio/learning/en_banana.mp3' },
     { id: 'en_water', category: '食物', en: 'Water', zh: '水', emoji: '💧', image: 'assets/images/cards/alpha_f.jpg', speakText: 'Water', audio: 'assets/audio/learning/en_water.mp3' },
     { id: 'en_sun', category: '自然', en: 'Sun', zh: '太阳', emoji: '☀️', image: 'assets/images/pictures/pic_sun.jpg', speakText: 'Sun', audio: 'assets/audio/learning/en_sun.mp3' },
-    { id: 'en_moon', category: '自然', en: 'Moon', zh: '月亮', emoji: '🌙', image: 'assets/images/pictures/pic_moon.jpg', speakText: 'Moon', audio: 'assets/audio/learning/en_moon.mp3' }
+    { id: 'en_moon', category: '自然', en: 'Moon', zh: '月亮', emoji: '🌙', image: 'assets/images/pictures/pic_moon.jpg', speakText: 'Moon', audio: 'assets/audio/learning/en_moon.mp3' },
+    // 第 2 期新增（2026-12-08）
+    { id: 'en_panda', category: '动物', en: 'Panda', zh: '熊猫', emoji: '🐼', image: 'assets/images/cards/alpha_p.jpg', speakText: 'Panda', audio: 'assets/audio/learning/en_panda.mp3', addedDate: '2026-12-08', issue: '第 2 期' },
+    { id: 'en_elephant', category: '动物', en: 'Elephant', zh: '大象', emoji: '🐘', image: 'assets/images/cards/alpha_e.jpg', speakText: 'Elephant', audio: 'assets/audio/learning/en_elephant.mp3', addedDate: '2026-12-08', issue: '第 2 期' },
+    { id: 'en_tree', category: '自然', en: 'Tree', zh: '大树', emoji: '🌳', image: 'assets/images/cards/alpha_t.jpg', speakText: 'Tree', audio: 'assets/audio/learning/en_tree.mp3', addedDate: '2026-12-08', issue: '第 2 期' },
+    { id: 'en_umbrella', category: '生活', en: 'Umbrella', zh: '雨伞', emoji: '☂️', image: 'assets/images/cards/alpha_u.jpg', speakText: 'Umbrella', audio: 'assets/audio/learning/en_umbrella.mp3', addedDate: '2026-12-08', issue: '第 2 期' }
   ],
   phrases: [
     { id: 'en_p_morning', en: 'Good morning!', zh: '早上好！', emoji: '🌅', speakText: 'Good morning!', audio: 'assets/audio/learning/en_p_morning.mp3' },
@@ -358,7 +399,9 @@ export const ENGLISH_DATA = {
     { id: 'en_p_love', en: 'I love you!', zh: '我爱你！', emoji: '❤️', speakText: 'I love you!', audio: 'assets/audio/learning/en_p_love.mp3' },
     { id: 'en_p_bye', en: 'See you tomorrow!', zh: '明天见！', emoji: '👋', speakText: 'See you tomorrow!', audio: 'assets/audio/learning/en_p_bye.mp3' },
     { id: 'en_p_play', en: "Good morning! Let's play together!", zh: '早上好！我们一起玩吧！', emoji: '🧸', speakText: "Good morning! Let's play together!", audio: 'assets/audio/learning/en_p_play.mp3' },
-    { id: 'en_p_job', en: 'Good job!', zh: '做得真棒！', emoji: '🌟', speakText: 'Good job!', audio: 'assets/audio/learning/en_p_job.mp3' }
+    { id: 'en_p_job', en: 'Good job!', zh: '做得真棒！', emoji: '🌟', speakText: 'Good job!', audio: 'assets/audio/learning/en_p_job.mp3' },
+    { id: 'en_p_like_apple', en: 'I like apples!', zh: '我喜欢吃苹果！', emoji: '🍎', speakText: 'I like apples!', audio: 'assets/audio/learning/en_p_like_apple.mp3', addedDate: '2026-12-08', issue: '第 2 期' },
+    { id: 'en_p_here_you_are', en: 'Yummy! Here you are!', zh: '真好吃！给你一个！', emoji: '🍓', speakText: 'Yummy! Here you are!', audio: 'assets/audio/learning/en_p_here_you_are.mp3', addedDate: '2026-12-08', issue: '第 2 期' }
   ]
 };
 
@@ -452,6 +495,23 @@ export const POETRY_LIST = [
       { id: 'poem_deng_guan_que_lou_2', text: '黄河入海流。', pinyin: 'huáng hé rù hǎi liú。', audio: 'assets/audio/learning/poem_deng_guan_que_lou_2.mp3' },
       { id: 'poem_deng_guan_que_lou_3', text: '欲穷千里目，', pinyin: 'yù qióng qiān lǐ mù，', audio: 'assets/audio/learning/poem_deng_guan_que_lou_3.mp3' },
       { id: 'poem_deng_guan_que_lou_4', text: '更上一层楼。', pinyin: 'gèng shàng yī céng lóu。', audio: 'assets/audio/learning/poem_deng_guan_que_lou_4.mp3' }
+    ]
+  },
+  {
+    id: 'poem_feng',
+    title: '风',
+    dynasty: '唐',
+    author: '李峤',
+    image: 'assets/images/book3/page6.jpg',
+    fullAudio: 'assets/audio/learning/poem_feng_full.mp3',
+    addedDate: '2026-12-08',
+    issue: '第 2 期',
+    story: '风儿看不见也摸不着，可它本领可大啦！秋天吹落金黄的树叶，春天吹开漂亮的花朵，吹过江面掀起高高的浪花，吹进竹林把竹子都吹得弯弯点头呢！',
+    lines: [
+      { id: 'poem_feng_1', text: '解落三秋叶，', pinyin: 'jiě luò sān qiū yè，', audio: 'assets/audio/learning/poem_feng_1.mp3' },
+      { id: 'poem_feng_2', text: '能开二月花。', pinyin: 'néng kāi èr yuè huā。', audio: 'assets/audio/learning/poem_feng_2.mp3' },
+      { id: 'poem_feng_3', text: '过江千尺浪，', pinyin: 'guò jiāng qiān chǐ làng，', audio: 'assets/audio/learning/poem_feng_3.mp3' },
+      { id: 'poem_feng_4', text: '入竹万竿斜。', pinyin: 'rù zhú wàn gān xié。', audio: 'assets/audio/learning/poem_feng_4.mp3' }
     ]
   }
 ];

@@ -1,11 +1,11 @@
 // 主应用入口：分龄双馆首页（绘本馆 + 六大启蒙点读馆）、路由切换与 PWA 离线注册
 
-import { BOOKS } from './data/books.js?v=21';
-import { LEARNING_MODULES } from './data/learning.js?v=21';
-import { renderBookReader } from './reader.js?v=21';
-import { renderLearningModule } from './learning.js?v=21';
-import { initParentCorner } from './parent.js?v=21';
-import { audioEngine } from './audio.js?v=21';
+import { BOOKS } from './data/books.js?v=22';
+import { LEARNING_MODULES } from './data/learning.js?v=22';
+import { renderBookReader } from './reader.js?v=22';
+import { renderLearningModule } from './learning.js?v=22';
+import { initParentCorner } from './parent.js?v=22';
+import { audioEngine } from './audio.js?v=22';
 
 const mainEl = document.getElementById('app-main');
 const ageFilterBar = document.getElementById('age-filter-bar');

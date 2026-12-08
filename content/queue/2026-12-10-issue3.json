@@ -1,0 +1,69 @@
+{
+  "publishDate": "2026-12-10",
+  "issue": "第 3 期",
+  "week": "2026-W50",
+  "headline": "第 3 期上新：认图+4 生活实景卡、认字+4 启蒙汉字、简单英语+雨天撑伞对话与 4 词卡、古诗词+《江南》！",
+  "notes": "严格只增不删：认图新增帽子/风筝/雨伞/冰淇淋 4 张实景卡；认字新增帽/瓜/叶/鸟巢（巢）4 字；简单英语新增米米&朵朵《雨天撑伞》情景对话与 Kite/Hat/Juice/Ice cream 4 词卡；古诗词新增汉乐府《江南》。",
+  "newBookIds": [],
+  "newModuleIds": ["pictures", "characters", "english", "poetry"],
+  "items": [
+    { "type": "module", "id": "pictures", "label": "🐾 认图 +4：帽子、风筝、雨伞、冰淇淋" },
+    { "type": "module", "id": "characters", "label": "字 认字 +4：帽、瓜、叶、牛" },
+    { "type": "module", "id": "english", "label": "🎭 简单英语：《雨天撑伞》对话 + 4 词卡" },
+    { "type": "module", "id": "poetry", "label": "📜 古诗词：汉乐府《江南》" }
+  ],
+  "payload": {
+    "pictures": [
+      { "id": "pic_hat", "category": "日常生活", "name": "帽子", "pinyin": "mào zi", "emoji": "👒", "image": "assets/images/cards/alpha_h.jpg", "color": "#FEF5E7", "speakText": "帽子，戴上漂亮的小帽子", "audio": "assets/audio/learning/pic_hat.mp3", "soundType": "pop" },
+      { "id": "pic_kite", "category": "日常生活", "name": "风筝", "pinyin": "fēng zheng", "emoji": "🪁", "image": "assets/images/cards/alpha_k.jpg", "color": "#EBF5FB", "speakText": "风筝，风筝飞高高", "audio": "assets/audio/learning/pic_kite.mp3", "soundType": "windchime" },
+      { "id": "pic_umbrella", "category": "日常生活", "name": "雨伞", "pinyin": "yǔ sǎn", "emoji": "☂️", "image": "assets/images/cards/alpha_u.jpg", "color": "#F5EEF8", "speakText": "雨伞，下雨啦撑开小雨伞", "audio": "assets/audio/learning/pic_umbrella.mp3", "soundType": "drop" },
+      { "id": "pic_icecream", "category": "水果", "name": "冰淇淋", "pinyin": "bīng qí lín", "emoji": "🍦", "image": "assets/images/cards/alpha_i.jpg", "color": "#FDEDEC", "speakText": "冰淇淋，凉凉甜甜的冰淇淋", "audio": "assets/audio/learning/pic_icecream.mp3", "soundType": "sparkle" }
+    ],
+    "characters": [
+      { "id": "char_mao2", "char": "帽", "pinyin": "mào", "emoji": "👒", "image": "assets/images/cards/alpha_h.jpg", "words": "帽子 · 草帽", "hint": "戴在头上的小帽子", "speakText": "帽，帽子的帽，戴帽子", "audio": "assets/audio/learning/char_mao2.mp3" },
+      { "id": "char_gua", "char": "瓜", "pinyin": "guā", "emoji": "🍉", "image": "assets/images/pictures/pic_watermelon.jpg", "words": "西瓜 · 甜瓜", "hint": "圆滚滚的大西瓜", "speakText": "瓜，西瓜的瓜，大西瓜", "audio": "assets/audio/learning/char_gua.mp3" },
+      { "id": "char_ye", "char": "叶", "pinyin": "yè", "emoji": "🍃", "image": "assets/images/cards/py_ie.jpg", "words": "树叶 · 绿叶", "hint": "树枝上绿绿的小叶子", "speakText": "叶，树叶的叶，绿叶子", "audio": "assets/audio/learning/char_ye.mp3" },
+      { "id": "char_niu", "char": "牛", "pinyin": "niú", "emoji": "🐮", "image": "assets/images/cards/py_iu.jpg", "words": "小牛 · 牛奶", "hint": "头上有两只弯弯小角", "speakText": "牛，小牛的牛，喝牛奶", "audio": "assets/audio/learning/char_niu.mp3" }
+    ],
+    "englishScenes": [
+      {
+        "id": "scene_rainy",
+        "title": "☔ 雨天撑伞 · 暖暖小路（第 3 期上新）",
+        "bgGradient": "linear-gradient(135deg, #EAF3FA 0%, #F5F1FA 100%)",
+        "accent": "#5C7CA6",
+        "turns": [
+          { "id": "en_p_rainy", "speaker": "mimi", "speakerName": "小熊米米", "en": "Oh! It is raining!", "zh": "呀！下雨啦！", "audio": "assets/audio/learning/en_p_rainy.mp3" },
+          { "id": "en_p_umbrella", "speaker": "duoduo", "speakerName": "小兔朵朵", "en": "Share my umbrella!", "zh": "我们一起撑伞吧！", "audio": "assets/audio/learning/en_p_umbrella.mp3" }
+        ]
+      }
+    ],
+    "englishWords": [
+      { "id": "en_hat", "category": "生活", "en": "Hat", "zh": "帽子", "emoji": "👒", "image": "assets/images/cards/alpha_h.jpg", "speakText": "Hat", "audio": "assets/audio/learning/en_hat.mp3" },
+      { "id": "en_kite", "category": "生活", "en": "Kite", "zh": "风筝", "emoji": "🪁", "image": "assets/images/cards/alpha_k.jpg", "speakText": "Kite", "audio": "assets/audio/learning/en_kite.mp3" },
+      { "id": "en_juice", "category": "食物", "en": "Juice", "zh": "果汁", "emoji": "🧃", "image": "assets/images/cards/alpha_j.jpg", "speakText": "Juice", "audio": "assets/audio/learning/en_juice.mp3" },
+      { "id": "en_lion", "category": "动物", "en": "Lion", "zh": "狮子", "emoji": "🦁", "image": "assets/images/cards/alpha_l.jpg", "speakText": "Lion", "audio": "assets/audio/learning/en_lion.mp3" }
+    ],
+    "englishPhrases": [
+      { "id": "en_p_rainy", "en": "Oh! It is raining!", "zh": "呀！下雨啦！", "emoji": "🌧️", "speakText": "Oh! It is raining!", "audio": "assets/audio/learning/en_p_rainy.mp3" },
+      { "id": "en_p_umbrella", "en": "Share my umbrella!", "zh": "我们一起撑伞吧！", "emoji": "☔", "speakText": "Share my umbrella!", "audio": "assets/audio/learning/en_p_umbrella.mp3" }
+    ],
+    "poems": [
+      {
+        "id": "poem_jiang_nan",
+        "title": "江南",
+        "dynasty": "汉",
+        "author": "汉乐府",
+        "image": "assets/images/book3/page4.jpg",
+        "fullAudio": "assets/audio/learning/poem_jiang_nan_full.mp3",
+        "fullSpeakText": "江南，汉乐府。江南可采莲，莲叶何田田。鱼戏莲叶间，鱼戏莲叶东，鱼戏莲叶西，鱼戏莲叶南，鱼戏莲叶北。",
+        "story": "夏天的江南池塘里，绿油油的荷叶圆圆的挨在一起，好多调皮的小鱼在荷叶下面东游游、西游游、南游游、北游游，开心极啦！",
+        "lines": [
+          { "id": "poem_jiang_nan_1", "text": "江南可采莲，", "pinyin": "jiāng nán kě cǎi lián，", "audio": "assets/audio/learning/poem_jiang_nan_1.mp3" },
+          { "id": "poem_jiang_nan_2", "text": "莲叶何田田。", "pinyin": "lián yè hé tián tián。", "audio": "assets/audio/learning/poem_jiang_nan_2.mp3" },
+          { "id": "poem_jiang_nan_3", "text": "鱼戏莲叶间，", "pinyin": "yú xì lián yè jiān，", "audio": "assets/audio/learning/poem_jiang_nan_3.mp3" },
+          { "id": "poem_jiang_nan_4", "text": "鱼戏莲叶东，鱼戏莲叶西。", "pinyin": "yú xì lián yè dōng，yú xì lián yè xī。", "audio": "assets/audio/learning/poem_jiang_nan_4.mp3" }
+        ]
+      }
+    ]
+  }
+}
