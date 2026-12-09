@@ -1,8 +1,8 @@
 {
-  "latestDate": "2026-12-08",
-  "latestIssue": "第 2 期",
+  "latestDate": "2026-12-09",
+  "latestIssue": "第 3 期",
   "currentWeek": "2026-W50",
-  "headline": "第 2 期上新：认图+4 动物实景卡、认字+4 高频汉字、简单英语+森林野餐情景对话与 4 词卡、古诗词+《风》！",
+  "headline": "第 3 期上新：认图+4 生活实景卡、认字+4 启蒙汉字、简单英语+雨天撑伞对话与 4 词卡、古诗词+《江南》！",
   "newBookIds": [],
   "newModuleIds": [
     "pictures",
@@ -14,25 +14,54 @@
     {
       "type": "module",
       "id": "pictures",
-      "label": "🐾 认图上新：大象、熊猫、狮子、斑马（24→28 张）"
+      "label": "🐾 认图 +4：帽子、风筝、雨伞、冰淇淋"
     },
     {
       "type": "module",
       "id": "characters",
-      "label": "字 认字上新：耳、风、树、伞（24→28 字）"
+      "label": "字 认字 +4：帽、瓜、叶、牛"
     },
     {
       "type": "module",
       "id": "english",
-      "label": "🎭 简单英语上新：《森林野餐》情景对话 + 4 词卡"
+      "label": "🎭 简单英语：《雨天撑伞》对话 + 4 词卡"
     },
     {
       "type": "module",
       "id": "poetry",
-      "label": "📜 古诗词上新：唐·李峤《风》（逐句+整首朗诵）"
+      "label": "📜 古诗词：汉乐府《江南》"
     }
   ],
   "history": [
+    {
+      "issue": "第 3 期",
+      "week": "2026-W50",
+      "date": "2026-12-09",
+      "headline": "第 3 期上新：认图+4 生活实景卡、认字+4 启蒙汉字、简单英语+雨天撑伞对话与 4 词卡、古诗词+《江南》！",
+      "notes": "严格只增不删：认图新增帽子/风筝/雨伞/冰淇淋 4 张实景卡；认字新增帽/瓜/叶/鸟巢（巢）4 字；简单英语新增米米&朵朵《雨天撑伞》情景对话与 Kite/Hat/Juice/Ice cream 4 词卡；古诗词新增汉乐府《江南》。",
+      "items": [
+        {
+          "type": "module",
+          "id": "pictures",
+          "label": "🐾 认图 +4：帽子、风筝、雨伞、冰淇淋"
+        },
+        {
+          "type": "module",
+          "id": "characters",
+          "label": "字 认字 +4：帽、瓜、叶、牛"
+        },
+        {
+          "type": "module",
+          "id": "english",
+          "label": "🎭 简单英语：《雨天撑伞》对话 + 4 词卡"
+        },
+        {
+          "type": "module",
+          "id": "poetry",
+          "label": "📜 古诗词：汉乐府《江南》"
+        }
+      ]
+    },
     {
       "issue": "第 2 期",
       "week": "2026-W50",
@@ -117,5 +146,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-08"
+  "updatedAt": "2026-12-09"
 }

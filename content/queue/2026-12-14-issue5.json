@@ -1,0 +1,69 @@
+{
+  "publishDate": "2026-12-14",
+  "issue": "第 5 期",
+  "week": "2026-W51",
+  "headline": "第 5 期上新：认图+4 动物与美食卡、认字+4 启蒙汉字、简单英语+睡前数星星对话与 4 词卡、古诗词+《梅花》！",
+  "notes": "严格只增不删：认图新增大白鹅/小鸡/果汁/水滴 4 张实景卡；认字新增鹅/花朵（朵）/白/红 4 字；简单英语新增米米&朵朵《数星星》情景对话与 Grape/Orange/Watermelon/Train 4 词卡；古诗词新增宋·王安石《梅花》。",
+  "newBookIds": [],
+  "newModuleIds": ["pictures", "characters", "english", "poetry"],
+  "items": [
+    { "type": "module", "id": "pictures", "label": "🐾 认图 +4：大白鹅、小鸡、果汁、小鱼" },
+    { "type": "module", "id": "characters", "label": "字 认字 +4：鹅、朵、白、红" },
+    { "type": "module", "id": "english", "label": "🎭 简单英语：《数星星》对话 + 4 词卡" },
+    { "type": "module", "id": "poetry", "label": "📜 古诗词：宋·王安石《梅花》" }
+  ],
+  "payload": {
+    "pictures": [
+      { "id": "pic_goose", "category": "小动物", "name": "大白鹅", "pinyin": "dà bái é", "emoji": "🦢", "image": "assets/images/cards/py_e.jpg", "color": "#EBF5FB", "speakText": "大白鹅，曲项向天歌", "audio": "assets/audio/learning/pic_goose.mp3", "soundType": "quack" },
+      { "id": "pic_chick", "category": "小动物", "name": "小鸡", "pinyin": "xiǎo jī", "emoji": "🐥", "image": "assets/images/cards/py_j.jpg", "color": "#FEF9E7", "speakText": "小鸡，叽叽叽找虫吃", "audio": "assets/audio/learning/pic_chick.mp3", "soundType": "chirp" },
+      { "id": "pic_juice", "category": "水果", "name": "果汁", "pinyin": "guǒ zhī", "emoji": "🧃", "image": "assets/images/cards/alpha_j.jpg", "color": "#FDEBD0", "speakText": "果汁，甜甜的鲜果汁", "audio": "assets/audio/learning/pic_juice.mp3", "soundType": "pop" },
+      { "id": "pic_fish", "category": "小动物", "name": "小鱼", "pinyin": "xiǎo yú", "emoji": "🐟", "image": "assets/images/cards/alpha_f.jpg", "color": "#D6EAF8", "speakText": "小鱼，在水里吐泡泡", "audio": "assets/audio/learning/pic_fish.mp3", "soundType": "drop" }
+    ],
+    "characters": [
+      { "id": "char_e", "char": "鹅", "pinyin": "é", "emoji": "🦢", "image": "assets/images/cards/py_e.jpg", "words": "白鹅 · 咏鹅", "hint": "白毛浮绿水的大白鹅", "speakText": "鹅，白鹅的鹅，大白鹅", "audio": "assets/audio/learning/char_e.mp3" },
+      { "id": "char_duo", "char": "朵", "pinyin": "duǒ", "emoji": "🌸", "image": "assets/images/pictures/pic_flower.jpg", "words": "花朵 · 云朵", "hint": "一朵漂亮的小花朵", "speakText": "朵，花朵的朵，小云朵", "audio": "assets/audio/learning/char_duo.mp3" },
+      { "id": "char_bai", "char": "白", "pinyin": "bái", "emoji": "☁️", "image": "assets/images/pictures/pic_cloud.jpg", "words": "白云 · 白色", "hint": "像洁白软绵的白云", "speakText": "白，白云的白，雪白", "audio": "assets/audio/learning/char_bai.mp3" },
+      { "id": "char_hong", "char": "红", "pinyin": "hóng", "emoji": "🍎", "image": "assets/images/pictures/pic_apple.jpg", "words": "红色 · 小红花", "hint": "红彤彤的大苹果", "speakText": "红，红色的红，小红花", "audio": "assets/audio/learning/char_hong.mp3" }
+    ],
+    "englishScenes": [
+      {
+        "id": "scene_stars",
+        "title": "✨ 阳台上数星星 · 晚安时光（第 5 期上新）",
+        "bgGradient": "linear-gradient(135deg, #E8EEF7 0%, #F4ECFA 100%)",
+        "accent": "#5C7CA6",
+        "turns": [
+          { "id": "en_p_look_stars", "speaker": "mimi", "speakerName": "小熊米米", "en": "Look! So many bright stars!", "zh": "快看！好多亮晶晶的星星！", "audio": "assets/audio/learning/en_p_look_stars.mp3" },
+          { "id": "en_p_twinkle", "speaker": "duoduo", "speakerName": "小兔朵朵", "en": "Twinkle, twinkle, little star!", "zh": "一闪一闪亮晶晶！", "audio": "assets/audio/learning/en_p_twinkle.mp3" }
+        ]
+      }
+    ],
+    "englishWords": [
+      { "id": "en_grape", "category": "食物", "en": "Grape", "zh": "葡萄", "emoji": "🍇", "image": "assets/images/pictures/pic_grape.jpg", "speakText": "Grape", "audio": "assets/audio/learning/en_grape.mp3" },
+      { "id": "en_strawberry", "category": "食物", "en": "Strawberry", "zh": "草莓", "emoji": "🍓", "image": "assets/images/pictures/pic_strawberry.jpg", "speakText": "Strawberry", "audio": "assets/audio/learning/en_strawberry.mp3" },
+      { "id": "en_watermelon", "category": "食物", "en": "Watermelon", "zh": "西瓜", "emoji": "🍉", "image": "assets/images/pictures/pic_watermelon.jpg", "speakText": "Watermelon", "audio": "assets/audio/learning/en_watermelon.mp3" },
+      { "id": "en_train", "category": "生活", "en": "Train", "zh": "小火车", "emoji": "🚂", "image": "assets/images/pictures/pic_train.jpg", "speakText": "Train", "audio": "assets/audio/learning/en_train.mp3" }
+    ],
+    "englishPhrases": [
+      { "id": "en_p_look_stars", "en": "Look! So many bright stars!", "zh": "快看！好多亮晶晶的星星！", "emoji": "✨", "speakText": "Look! So many bright stars!", "audio": "assets/audio/learning/en_p_look_stars.mp3" },
+      { "id": "en_p_twinkle", "en": "Twinkle, twinkle, little star!", "zh": "一闪一闪亮晶晶！", "emoji": "🌟", "speakText": "Twinkle, twinkle, little star!", "audio": "assets/audio/learning/en_p_twinkle.mp3" }
+    ],
+    "poems": [
+      {
+        "id": "poem_mei_hua",
+        "title": "梅花",
+        "dynasty": "宋",
+        "author": "王安石",
+        "image": "assets/images/book2/page5.jpg",
+        "fullAudio": "assets/audio/learning/poem_mei_hua_full.mp3",
+        "fullSpeakText": "梅花，宋，王安石。墙角数枝梅，凌寒独自开。遥知不是雪，为有暗香来。",
+        "story": "冬天冷呼呼的，墙角却有几枝勇敢的小梅花独自开出了洁白的花朵。远远看去好像白雪一样，可一阵微风吹来淡淡的清香，就知道那是香香的梅花呀！",
+        "lines": [
+          { "id": "poem_mei_hua_1", "text": "墙角数枝梅，", "pinyin": "qiáng jiǎo shù zhī méi，", "audio": "assets/audio/learning/poem_mei_hua_1.mp3" },
+          { "id": "poem_mei_hua_2", "text": "凌寒独自开。", "pinyin": "líng hán dú zì kāi。", "audio": "assets/audio/learning/poem_mei_hua_2.mp3" },
+          { "id": "poem_mei_hua_3", "text": "遥知不是雪，", "pinyin": "yáo zhī bú shì xuě，", "audio": "assets/audio/learning/poem_mei_hua_3.mp3" },
+          { "id": "poem_mei_hua_4", "text": "为有暗香来。", "pinyin": "wèi yǒu àn xiāng lái。", "audio": "assets/audio/learning/poem_mei_hua_4.mp3" }
+        ]
+      }
+    ]
+  }
+}

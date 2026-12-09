@@ -1,6 +1,6 @@
 // 轻家长角（长按 2 秒防误触解锁）+ 护眼定时提醒 + 语速/夜间暖光控制 + 统一 A4 PDF 打印中心
 
-import { BOOKS } from './data/books.js?v=22';
+import { BOOKS } from './data/books.js?v=23';
 import {
   PICTURE_CARDS,
   CHARACTER_CARDS,
@@ -8,9 +8,9 @@ import {
   PINYIN_GROUPS,
   ENGLISH_DATA,
   POETRY_LIST
-} from './data/learning.js?v=22';
-import { CHAR_PICTOGRAPHS } from './data/pictographs.js?v=22';
-import { audioEngine } from './audio.js?v=22';
+} from './data/learning.js?v=23';
+import { CHAR_PICTOGRAPHS } from './data/pictographs.js?v=23';
+import { audioEngine } from './audio.js?v=23';
 
 export function initParentCorner({ onToast, onGoHome }) {
   const lockBtn = document.getElementById('btn-parent-lock');

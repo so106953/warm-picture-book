@@ -19,7 +19,7 @@ export const LEARNING_MODULES = [
     accent: '#C97B4B',
     icon: '🐾',
     badge: '0–4 岁推荐',
-    description: '28 张柔和认知卡，点一下听标准名称与趣味短句'
+    description: '32 张柔和认知卡，点一下听标准名称与趣味短句'
   },
   {
     id: 'characters',
@@ -31,7 +31,7 @@ export const LEARNING_MODULES = [
     accent: '#B88435',
     icon: '字',
     badge: '2–6 岁推荐',
-    description: '28 个启蒙大汉字，带拼音、组词与实景联想小图'
+    description: '32 个启蒙大汉字，带拼音、组词与实景联想小图'
   },
   {
     id: 'alphabet',
@@ -67,7 +67,7 @@ export const LEARNING_MODULES = [
     accent: '#7A5FA8',
     icon: 'Hi',
     badge: '2–6 岁推荐',
-    description: '5 组情景卡通对话 + 22 个生活词卡，温和语音跟读'
+    description: '6 组情景卡通对话 + 26 个生活词卡，温和语音跟读'
   },
   {
     id: 'poetry',
@@ -79,7 +79,7 @@ export const LEARNING_MODULES = [
     accent: '#B55B67',
     icon: '诗',
     badge: '3–6 岁推荐',
-    description: '7 首经典启蒙唐诗，配水彩意境画，支持逐句点读'
+    description: '8 首经典启蒙唐诗，配水彩意境画，支持逐句点读'
   }
 ];
 
@@ -117,7 +117,11 @@ export const PICTURE_CARDS = [
   { id: 'pic_elephant', category: '小动物', name: '大象', pinyin: 'dà xiàng', emoji: '🐘', image: 'assets/images/cards/alpha_e.jpg', color: '#E8EEF5', speakText: '大象，长长的鼻子喷水啦', audio: 'assets/audio/learning/pic_elephant.mp3', soundType: 'pop', addedDate: '2026-12-08', issue: '第 2 期' },
   { id: 'pic_panda', category: '小动物', name: '熊猫', pinyin: 'xióng māo', emoji: '🐼', image: 'assets/images/cards/alpha_p.jpg', color: '#EAF4EC', speakText: '熊猫，圆滚滚爱吃竹子', audio: 'assets/audio/learning/pic_panda.mp3', soundType: 'giggle', addedDate: '2026-12-08', issue: '第 2 期' },
   { id: 'pic_lion', category: '小动物', name: '狮子', pinyin: 'shī zi', emoji: '🦁', image: 'assets/images/cards/alpha_l.jpg', color: '#FEF5E7', speakText: '狮子，威风的大狮子', audio: 'assets/audio/learning/pic_lion.mp3', soundType: 'pop', addedDate: '2026-12-08', issue: '第 2 期' },
-  { id: 'pic_zebra', category: '小动物', name: '斑马', pinyin: 'bān mǎ', emoji: '🦓', image: 'assets/images/cards/alpha_z.jpg', color: '#F4F6F7', speakText: '斑马，黑白条纹跑得快', audio: 'assets/audio/learning/pic_zebra.mp3', soundType: 'sparkle', addedDate: '2026-12-08', issue: '第 2 期' }
+  { id: 'pic_zebra', category: '小动物', name: '斑马', pinyin: 'bān mǎ', emoji: '🦓', image: 'assets/images/cards/alpha_z.jpg', color: '#F4F6F7', speakText: '斑马，黑白条纹跑得快', audio: 'assets/audio/learning/pic_zebra.mp3', soundType: 'sparkle', addedDate: '2026-12-08', issue: '第 2 期' },
+  {"id": "pic_hat", "category": "日常生活", "name": "帽子", "pinyin": "mào zi", "emoji": "👒", "image": "assets/images/cards/alpha_h.jpg", "color": "#FEF5E7", "speakText": "帽子，戴上漂亮的小帽子", "audio": "assets/audio/learning/pic_hat.mp3", "soundType": "pop", "addedDate": "2026-12-09", "issue": "第 3 期"},
+  {"id": "pic_kite", "category": "日常生活", "name": "风筝", "pinyin": "fēng zheng", "emoji": "🪁", "image": "assets/images/cards/alpha_k.jpg", "color": "#EBF5FB", "speakText": "风筝，风筝飞高高", "audio": "assets/audio/learning/pic_kite.mp3", "soundType": "windchime", "addedDate": "2026-12-09", "issue": "第 3 期"},
+  {"id": "pic_umbrella", "category": "日常生活", "name": "雨伞", "pinyin": "yǔ sǎn", "emoji": "☂️", "image": "assets/images/cards/alpha_u.jpg", "color": "#F5EEF8", "speakText": "雨伞，下雨啦撑开小雨伞", "audio": "assets/audio/learning/pic_umbrella.mp3", "soundType": "drop", "addedDate": "2026-12-09", "issue": "第 3 期"},
+  {"id": "pic_icecream", "category": "水果", "name": "冰淇淋", "pinyin": "bīng qí lín", "emoji": "🍦", "image": "assets/images/cards/alpha_i.jpg", "color": "#FDEDEC", "speakText": "冰淇淋，凉凉甜甜的冰淇淋", "audio": "assets/audio/learning/pic_icecream.mp3", "soundType": "sparkle", "addedDate": "2026-12-09", "issue": "第 3 期"}
 ];
 
 // 2. 认字模块（24个高频启蒙汉字，搭配真实关联事物实景小图帮助联想理解）
@@ -150,7 +154,11 @@ export const CHARACTER_CARDS = [
   { id: 'char_er', char: '耳', pinyin: 'ěr', emoji: '👂', image: 'assets/images/cards/py_er.jpg', words: '耳朵 · 听一听', hint: '像弯弯的小耳朵', speakText: '耳，耳朵的耳，听一听', audio: 'assets/audio/learning/char_er.mp3', addedDate: '2026-12-08', issue: '第 2 期' },
   { id: 'char_feng', char: '风', pinyin: 'fēng', emoji: '🪁', image: 'assets/images/cards/alpha_k.jpg', words: '微风 · 风筝', hint: '吹起风筝的温柔微风', speakText: '风，微风的风，放风筝', audio: 'assets/audio/learning/char_feng.mp3', addedDate: '2026-12-08', issue: '第 2 期' },
   { id: 'char_shu', char: '树', pinyin: 'shù', emoji: '🌳', image: 'assets/images/cards/alpha_t.jpg', words: '大树 · 树叶', hint: '绿油油的大树', speakText: '树，大树的树，绿树叶', audio: 'assets/audio/learning/char_shu.mp3', addedDate: '2026-12-08', issue: '第 2 期' },
-  { id: 'char_san', char: '伞', pinyin: 'sǎn', emoji: '☂️', image: 'assets/images/cards/alpha_u.jpg', words: '雨伞 · 小花伞', hint: '像撑开的圆圆雨伞', speakText: '伞，雨伞的伞，打小花伞', audio: 'assets/audio/learning/char_san.mp3', addedDate: '2026-12-08', issue: '第 2 期' }
+  { id: 'char_san', char: '伞', pinyin: 'sǎn', emoji: '☂️', image: 'assets/images/cards/alpha_u.jpg', words: '雨伞 · 小花伞', hint: '像撑开的圆圆雨伞', speakText: '伞，雨伞的伞，打小花伞', audio: 'assets/audio/learning/char_san.mp3', addedDate: '2026-12-08', issue: '第 2 期' },
+  {"id": "char_mao2", "char": "帽", "pinyin": "mào", "emoji": "👒", "image": "assets/images/cards/alpha_h.jpg", "words": "帽子 · 草帽", "hint": "戴在头上的小帽子", "speakText": "帽，帽子的帽，戴帽子", "audio": "assets/audio/learning/char_mao2.mp3", "addedDate": "2026-12-09", "issue": "第 3 期"},
+  {"id": "char_gua", "char": "瓜", "pinyin": "guā", "emoji": "🍉", "image": "assets/images/pictures/pic_watermelon.jpg", "words": "西瓜 · 甜瓜", "hint": "圆滚滚的大西瓜", "speakText": "瓜，西瓜的瓜，大西瓜", "audio": "assets/audio/learning/char_gua.mp3", "addedDate": "2026-12-09", "issue": "第 3 期"},
+  {"id": "char_ye", "char": "叶", "pinyin": "yè", "emoji": "🍃", "image": "assets/images/cards/py_ie.jpg", "words": "树叶 · 绿叶", "hint": "树枝上绿绿的小叶子", "speakText": "叶，树叶的叶，绿叶子", "audio": "assets/audio/learning/char_ye.mp3", "addedDate": "2026-12-09", "issue": "第 3 期"},
+  {"id": "char_niu", "char": "牛", "pinyin": "niú", "emoji": "🐮", "image": "assets/images/cards/py_iu.jpg", "words": "小牛 · 牛奶", "hint": "头上有两只弯弯小角", "speakText": "牛，小牛的牛，喝牛奶", "audio": "assets/audio/learning/char_niu.mp3", "addedDate": "2026-12-09", "issue": "第 3 期"}
 ];
 
 // 3. 字母模块（完整 A-Z 26 个英文字母，高清真实生活照片 + 绘本同款温柔女声「A, apple」格式）
@@ -364,7 +372,8 @@ export const ENGLISH_DATA = {
           audio: 'assets/audio/learning/en_p_here_you_are.mp3'
         }
       ]
-    }
+    },
+  {"id": "scene_rainy", "title": "☔ 雨天撑伞 · 暖暖小路（第 3 期上新）", "bgGradient": "linear-gradient(135deg, #EAF3FA 0%, #F5F1FA 100%)", "accent": "#5C7CA6", "turns": [{"id": "en_p_rainy", "speaker": "mimi", "speakerName": "小熊米米", "en": "Oh! It is raining!", "zh": "呀！下雨啦！", "audio": "assets/audio/learning/en_p_rainy.mp3"}, {"id": "en_p_umbrella", "speaker": "duoduo", "speakerName": "小兔朵朵", "en": "Share my umbrella!", "zh": "我们一起撑伞吧！", "audio": "assets/audio/learning/en_p_umbrella.mp3"}], "addedDate": "2026-12-09", "issue": "第 3 期"}
   ],
   words: [
     { id: 'en_red', category: '颜色', en: 'Red', zh: '红色', emoji: '❤️', swatch: '#E26A6A', speakText: 'Red', audio: 'assets/audio/learning/en_red.mp3' },
@@ -389,7 +398,11 @@ export const ENGLISH_DATA = {
     { id: 'en_panda', category: '动物', en: 'Panda', zh: '熊猫', emoji: '🐼', image: 'assets/images/cards/alpha_p.jpg', speakText: 'Panda', audio: 'assets/audio/learning/en_panda.mp3', addedDate: '2026-12-08', issue: '第 2 期' },
     { id: 'en_elephant', category: '动物', en: 'Elephant', zh: '大象', emoji: '🐘', image: 'assets/images/cards/alpha_e.jpg', speakText: 'Elephant', audio: 'assets/audio/learning/en_elephant.mp3', addedDate: '2026-12-08', issue: '第 2 期' },
     { id: 'en_tree', category: '自然', en: 'Tree', zh: '大树', emoji: '🌳', image: 'assets/images/cards/alpha_t.jpg', speakText: 'Tree', audio: 'assets/audio/learning/en_tree.mp3', addedDate: '2026-12-08', issue: '第 2 期' },
-    { id: 'en_umbrella', category: '生活', en: 'Umbrella', zh: '雨伞', emoji: '☂️', image: 'assets/images/cards/alpha_u.jpg', speakText: 'Umbrella', audio: 'assets/audio/learning/en_umbrella.mp3', addedDate: '2026-12-08', issue: '第 2 期' }
+    { id: 'en_umbrella', category: '生活', en: 'Umbrella', zh: '雨伞', emoji: '☂️', image: 'assets/images/cards/alpha_u.jpg', speakText: 'Umbrella', audio: 'assets/audio/learning/en_umbrella.mp3', addedDate: '2026-12-08', issue: '第 2 期' },
+  {"id": "en_hat", "category": "生活", "en": "Hat", "zh": "帽子", "emoji": "👒", "image": "assets/images/cards/alpha_h.jpg", "speakText": "Hat", "audio": "assets/audio/learning/en_hat.mp3", "addedDate": "2026-12-09", "issue": "第 3 期"},
+  {"id": "en_kite", "category": "生活", "en": "Kite", "zh": "风筝", "emoji": "🪁", "image": "assets/images/cards/alpha_k.jpg", "speakText": "Kite", "audio": "assets/audio/learning/en_kite.mp3", "addedDate": "2026-12-09", "issue": "第 3 期"},
+  {"id": "en_juice", "category": "食物", "en": "Juice", "zh": "果汁", "emoji": "🧃", "image": "assets/images/cards/alpha_j.jpg", "speakText": "Juice", "audio": "assets/audio/learning/en_juice.mp3", "addedDate": "2026-12-09", "issue": "第 3 期"},
+  {"id": "en_lion", "category": "动物", "en": "Lion", "zh": "狮子", "emoji": "🦁", "image": "assets/images/cards/alpha_l.jpg", "speakText": "Lion", "audio": "assets/audio/learning/en_lion.mp3", "addedDate": "2026-12-09", "issue": "第 3 期"}
   ],
   phrases: [
     { id: 'en_p_morning', en: 'Good morning!', zh: '早上好！', emoji: '🌅', speakText: 'Good morning!', audio: 'assets/audio/learning/en_p_morning.mp3' },
@@ -401,7 +414,9 @@ export const ENGLISH_DATA = {
     { id: 'en_p_play', en: "Good morning! Let's play together!", zh: '早上好！我们一起玩吧！', emoji: '🧸', speakText: "Good morning! Let's play together!", audio: 'assets/audio/learning/en_p_play.mp3' },
     { id: 'en_p_job', en: 'Good job!', zh: '做得真棒！', emoji: '🌟', speakText: 'Good job!', audio: 'assets/audio/learning/en_p_job.mp3' },
     { id: 'en_p_like_apple', en: 'I like apples!', zh: '我喜欢吃苹果！', emoji: '🍎', speakText: 'I like apples!', audio: 'assets/audio/learning/en_p_like_apple.mp3', addedDate: '2026-12-08', issue: '第 2 期' },
-    { id: 'en_p_here_you_are', en: 'Yummy! Here you are!', zh: '真好吃！给你一个！', emoji: '🍓', speakText: 'Yummy! Here you are!', audio: 'assets/audio/learning/en_p_here_you_are.mp3', addedDate: '2026-12-08', issue: '第 2 期' }
+    { id: 'en_p_here_you_are', en: 'Yummy! Here you are!', zh: '真好吃！给你一个！', emoji: '🍓', speakText: 'Yummy! Here you are!', audio: 'assets/audio/learning/en_p_here_you_are.mp3', addedDate: '2026-12-08', issue: '第 2 期' },
+    {"id": "en_p_rainy", "en": "Oh! It is raining!", "zh": "呀！下雨啦！", "emoji": "🌧️", "speakText": "Oh! It is raining!", "audio": "assets/audio/learning/en_p_rainy.mp3", "addedDate": "2026-12-09", "issue": "第 3 期"},
+    {"id": "en_p_umbrella", "en": "Share my umbrella!", "zh": "我们一起撑伞吧！", "emoji": "☔", "speakText": "Share my umbrella!", "audio": "assets/audio/learning/en_p_umbrella.mp3", "addedDate": "2026-12-09", "issue": "第 3 期"}
   ]
 };
 
@@ -513,5 +528,6 @@ export const POETRY_LIST = [
       { id: 'poem_feng_3', text: '过江千尺浪，', pinyin: 'guò jiāng qiān chǐ làng，', audio: 'assets/audio/learning/poem_feng_3.mp3' },
       { id: 'poem_feng_4', text: '入竹万竿斜。', pinyin: 'rù zhú wàn gān xié。', audio: 'assets/audio/learning/poem_feng_4.mp3' }
     ]
-  }
+  },
+  {"id": "poem_jiang_nan", "title": "江南", "dynasty": "汉", "author": "汉乐府", "image": "assets/images/book3/page4.jpg", "fullAudio": "assets/audio/learning/poem_jiang_nan_full.mp3", "story": "夏天的江南池塘里，绿油油的荷叶圆圆的挨在一起，好多调皮的小鱼在荷叶下面东游游、西游游、南游游、北游游，开心极啦！", "lines": [{"id": "poem_jiang_nan_1", "text": "江南可采莲，", "pinyin": "jiāng nán kě cǎi lián，", "audio": "assets/audio/learning/poem_jiang_nan_1.mp3"}, {"id": "poem_jiang_nan_2", "text": "莲叶何田田。", "pinyin": "lián yè hé tián tián。", "audio": "assets/audio/learning/poem_jiang_nan_2.mp3"}, {"id": "poem_jiang_nan_3", "text": "鱼戏莲叶间，", "pinyin": "yú xì lián yè jiān，", "audio": "assets/audio/learning/poem_jiang_nan_3.mp3"}, {"id": "poem_jiang_nan_4", "text": "鱼戏莲叶东，鱼戏莲叶西。", "pinyin": "yú xì lián yè dōng，yú xì lián yè xī。", "audio": "assets/audio/learning/poem_jiang_nan_4.mp3"}], "addedDate": "2026-12-09", "issue": "第 3 期"}
 ];

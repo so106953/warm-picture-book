@@ -113,11 +113,13 @@ def inject_pack_into_learning_js(data: dict, issue_label: str, today: str):
             word_entries,
         )
 
-    # 5. 简单英语日常句追加
+    # 5. 简单英语日常句追加（仅在 phrases 区块内判重，避免被 scenes.turns 里的同 ID 误判）
     phrases = payload.get("englishPhrases") or []
+    phrases_block_m = re.search(r"phrases:\s*\[.*?(\n  \]\n\};)", txt, re.S)
+    phrases_block = phrases_block_m.group(0) if phrases_block_m else ""
     phrase_entries = []
     for item in phrases:
-        if f"id: '{item['id']}'" in txt or f'"id": "{item["id"]}"' in txt:
+        if f"id: '{item['id']}'" in phrases_block or f'"id": "{item["id"]}"' in phrases_block:
             continue
         item.setdefault("addedDate", today)
         item.setdefault("issue", issue_label)

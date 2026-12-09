@@ -4,7 +4,7 @@
 // - 每页 1–2 个温和点击彩蛋（播放轻柔音效 + 浮动温暖气泡）
 // - 支持点击左右翻页、键盘左右方向键翻页、页码圆点直达
 
-import { audioEngine } from './audio.js?v=22';
+import { audioEngine } from './audio.js?v=23';
 
 export function renderBookReader(container, book, { onBack, onToast }) {
   let pageIndex = 0;
