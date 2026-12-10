@@ -1,9 +1,9 @@
-name: Mon/Wed/Fri Scheduled Content Release
+name: Weekly Wednesday Scheduled Content Release
 
 on:
   schedule:
-    # 每周一、周三、周五 20:00（北京时间 = UTC 12:00）自动在云端运行，电脑关机也生效
-    - cron: "0 12 * * 1,3,5"
+    # 每周三 20:00（北京时间 = UTC 12:00）自动在云端运行，电脑关机也生效
+    - cron: "0 12 * * 3"
   workflow_dispatch:
 
 permissions:
