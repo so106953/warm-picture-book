@@ -1,38 +1,34 @@
 {
-  "latestDate": "2026-12-09",
-  "latestIssue": "第 3 期",
+  "latestDate": "2026-12-10",
+  "latestIssue": "第 4 期",
   "currentWeek": "2026-W50",
-  "headline": "第 3 期上新：认图+4 生活实景卡、认字+4 启蒙汉字、简单英语+雨天撑伞对话与 4 词卡、古诗词+《江南》！",
-  "newBookIds": [],
-  "newModuleIds": [
-    "pictures",
-    "characters",
-    "english",
-    "poetry"
+  "headline": "绘本馆重磅上新！第 4 本全水彩精绘绘本《小熊的彩虹野餐日》（小熊米米 & 小兔朵朵主演）上线！",
+  "newBookIds": [
+    "book4"
   ],
+  "newModuleIds": [],
   "latestItems": [
     {
-      "type": "module",
-      "id": "pictures",
-      "label": "🐾 认图 +4：帽子、风筝、雨伞、冰淇淋"
-    },
-    {
-      "type": "module",
-      "id": "characters",
-      "label": "字 认字 +4：帽、瓜、叶、牛"
-    },
-    {
-      "type": "module",
-      "id": "english",
-      "label": "🎭 简单英语：《雨天撑伞》对话 + 4 词卡"
-    },
-    {
-      "type": "module",
-      "id": "poetry",
-      "label": "📜 古诗词：汉乐府《江南》"
+      "type": "book",
+      "id": "book4",
+      "label": "📖 新绘本：《小熊的彩虹野餐日》（2–4岁 · 6 页全水彩精绘）"
     }
   ],
   "history": [
+    {
+      "issue": "第 4 期",
+      "week": "2026-W50",
+      "date": "2026-12-10",
+      "headline": "绘本馆上新第 4 本全水彩绘本《小熊的彩虹野餐日》",
+      "notes": "严格只增不删：新增第 4 本原创暖水彩绘本《小熊的彩虹野餐日》（封面 + 6 页无水印同主角水彩精绘 + 温柔女声朗读），讲述米米与朵朵野餐遇太阳雨、共享七色彩虹的温暖故事，同步支持 A4 打印。",
+      "items": [
+        {
+          "type": "book",
+          "id": "book4",
+          "label": "📖 《小熊的彩虹野餐日》（2–4岁）"
+        }
+      ]
+    },
     {
       "issue": "第 3 期",
       "week": "2026-W50",

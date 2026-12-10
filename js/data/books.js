@@ -365,5 +365,91 @@ export const BOOKS = [
         ]
       }
     ]
+  },
+  {
+    id: 'book4',
+    title: '小熊的彩虹野餐日',
+    subtitle: '友谊分享暖心绘本',
+    ageGroup: '2-4',
+    ageLabel: '2–4 岁',
+    addedDate: '2026-12-10',
+    issue: '第 4 期',
+    theme: '友谊分享 · 乐观陪伴',
+    cover: 'assets/images/book4/cover.jpg',
+    accentColor: '#E59866',
+    bgTint: '#FEF7EC',
+    featured: true,
+    description: '阳光暖暖的早晨，小熊米米提着野餐篮和小兔朵朵去草地野餐。一场俏皮的太阳雨突然落下，躲在小黄伞下的好朋友竟然遇见了最美的七色彩虹！',
+    parentTips: [
+      '共读到分享红苹果和蜂蜜蛋糕时，可以鼓励宝宝模仿说“给你吃”“谢谢你”，练习社交礼貌。',
+      '太阳雨这一页非常合适引导情绪转念：遇到计划被打乱的小意外，只要和好朋友在一起，也会变成惊喜。',
+      '最后一页可以和宝宝一起数一数彩虹的颜色，延伸到“简单英语”模块认读颜色词。'
+    ],
+    discussionQuestions: [
+      '米米和朵朵带了什么好吃的去野餐呀？',
+      '下太阳雨的时候他们躲在哪里，后来天空中出现了什么？'
+    ],
+    pages: [
+      {
+        pageNumber: 1,
+        image: 'assets/images/book4/page1.jpg',
+        audio: 'assets/audio/books/book4_p1.mp3',
+        sentences: [
+          '暖暖的阳光照在青青草地上，',
+          '小熊米米提着野餐篮，远远向蹦蹦跳跳的小兔朵朵挥挥手。'
+        ],
+        hotspots: []
+      },
+      {
+        pageNumber: 2,
+        image: 'assets/images/book4/page2.jpg',
+        audio: 'assets/audio/books/book4_p2.mp3',
+        sentences: [
+          '大橡树下开满了白色小雏菊，',
+          '米米和朵朵一起把红白格子野餐垫铺得平平整整。'
+        ],
+        hotspots: []
+      },
+      {
+        pageNumber: 3,
+        image: 'assets/images/book4/page3.jpg',
+        audio: 'assets/audio/books/book4_p3.mp3',
+        sentences: [
+          '米米拿出又红又脆的大苹果和甜甜的蜂蜜蛋糕，',
+          '笑眯眯地递给朵朵：“好朋友，我们一起分享吧！”'
+        ],
+        hotspots: []
+      },
+      {
+        pageNumber: 4,
+        image: 'assets/images/book4/page4.jpg',
+        audio: 'assets/audio/books/book4_p4.mp3',
+        sentences: [
+          '滴答、滴答！天空忽然下起一场亮晶晶的太阳雨，',
+          '两个好朋友赶紧撑开鹅黄色的小雨伞，挤在一起咯咯笑。'
+        ],
+        hotspots: []
+      },
+      {
+        pageNumber: 5,
+        image: 'assets/images/book4/page5.jpg',
+        audio: 'assets/audio/books/book4_p5.mp3',
+        sentences: [
+          '太阳雨停啦！天边架起了一座弯弯的七色彩虹桥，',
+          '米米和朵朵手拉着手，开心地指着彩虹和小蝴蝶欢呼。'
+        ],
+        hotspots: []
+      },
+      {
+        pageNumber: 6,
+        image: 'assets/images/book4/page6.jpg',
+        audio: 'assets/audio/books/book4_p6.mp3',
+        sentences: [
+          '夕阳洒下金色的余晖，米米和朵朵一起拎着野餐篮回家，',
+          '有好朋友陪伴的每一天，都像彩虹一样甜。'
+        ],
+        hotspots: []
+      }
+    ]
   }
 ];

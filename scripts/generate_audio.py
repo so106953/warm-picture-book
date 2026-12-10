@@ -43,6 +43,13 @@ BOOK_TASKS = [
     ("assets/audio/books/book3_p6.mp3", "朵朵轻轻拆开云朵信封，里面飞出一朵蓬松软绵的小白云，飘到小树头顶，沙沙地下起了一场温柔的太阳雨。", ZH_VOICE, "-12%"),
     ("assets/audio/books/book3_p7.mp3", "小树喝饱了雨水，开出了一朵朵淡粉色的小花，天空还架起了一座弯弯的七色彩虹桥。", ZH_VOICE, "-12%"),
     ("assets/audio/books/book3_p8.mp3", "原来最珍贵的信，总是寄给最需要温暖的朋友。朵朵背起空邮包，哼着歌向下一站出发啦。", ZH_VOICE, "-12%"),
+    # Book 4 (2-4岁 友谊分享暖心绘本)
+    ("assets/audio/books/book4_p1.mp3", "暖暖的阳光照在青青草地上，小熊米米提着野餐篮，远远向蹦蹦跳跳的小兔朵朵挥挥手。", ZH_VOICE, "-14%"),
+    ("assets/audio/books/book4_p2.mp3", "大橡树下开满了白色小雏菊，米米和朵朵一起把红白格子野餐垫铺得平平整整。", ZH_VOICE, "-14%"),
+    ("assets/audio/books/book4_p3.mp3", "米米拿出又红又脆的大苹果和甜甜的蜂蜜蛋糕，笑眯眯地递给朵朵：好朋友，我们一起分享吧！", ZH_VOICE, "-14%"),
+    ("assets/audio/books/book4_p4.mp3", "滴答、滴答！天空忽然下起一场亮晶晶的太阳雨，两个好朋友赶紧撑开鹅黄色的小雨伞，挤在一起咯咯笑。", ZH_VOICE, "-14%"),
+    ("assets/audio/books/book4_p5.mp3", "太阳雨停啦！天边架起了一座弯弯的七色彩虹桥，米米和朵朵手拉着手，开心地指着彩虹和小蝴蝶欢呼。", ZH_VOICE, "-14%"),
+    ("assets/audio/books/book4_p6.mp3", "夕阳洒下金色的余晖，米米和朵朵一起拎着野餐篮回家，有好朋友陪伴的每一天，都像彩虹一样甜。", ZH_VOICE, "-15%"),
 ]
 
 # 2. 鼓励语音
