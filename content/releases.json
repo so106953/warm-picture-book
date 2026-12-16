@@ -1,20 +1,67 @@
 {
-  "latestDate": "2026-12-10",
-  "latestIssue": "第 4 期",
-  "currentWeek": "2026-W50",
-  "headline": "绘本馆重磅上新！第 4 本全水彩精绘绘本《小熊的彩虹野餐日》（小熊米米 & 小兔朵朵主演）上线！",
-  "newBookIds": [
-    "book4"
+  "latestDate": "2026-12-17",
+  "latestIssue": "第 5 期",
+  "currentWeek": "2026-W51",
+  "headline": "第 5 期上新：认图+4 音乐与玩具卡、认字+4 启蒙汉字、简单英语+音乐派对对话与 4 词卡、古诗词+《池上》！",
+  "newBookIds": [],
+  "newModuleIds": [
+    "pictures",
+    "characters",
+    "english",
+    "poetry"
   ],
-  "newModuleIds": [],
   "latestItems": [
     {
-      "type": "book",
-      "id": "book4",
-      "label": "📖 新绘本：《小熊的彩虹野餐日》（2–4岁 · 6 页全水彩精绘）"
+      "type": "module",
+      "id": "pictures",
+      "label": "🐾 认图 +4：小提琴、木琴、悠悠球、大树"
+    },
+    {
+      "type": "module",
+      "id": "characters",
+      "label": "字 认字 +4：果、星、车、船"
+    },
+    {
+      "type": "module",
+      "id": "english",
+      "label": "🎭 简单英语：《音乐小派对》对话 + 4 词卡"
+    },
+    {
+      "type": "module",
+      "id": "poetry",
+      "label": "📜 古诗词：唐·白居易《池上》"
     }
   ],
   "history": [
+    {
+      "issue": "第 5 期",
+      "week": "2026-W51",
+      "date": "2026-12-17",
+      "headline": "第 5 期上新：认图+4 音乐与玩具卡、认字+4 启蒙汉字、简单英语+音乐派对对话与 4 词卡、古诗词+《池上》！",
+      "notes": "严格只增不删：认图新增小提琴/木琴/悠悠球/大树 4 张实景卡；认字新增果/星/车/船 4 字；简单英语新增米米&朵朵《音乐小派对》情景对话与 Violin/Star/Flower/Rainbow 4 词卡；古诗词新增唐·白居易《池上》。",
+      "items": [
+        {
+          "type": "module",
+          "id": "pictures",
+          "label": "🐾 认图 +4：小提琴、木琴、悠悠球、大树"
+        },
+        {
+          "type": "module",
+          "id": "characters",
+          "label": "字 认字 +4：果、星、车、船"
+        },
+        {
+          "type": "module",
+          "id": "english",
+          "label": "🎭 简单英语：《音乐小派对》对话 + 4 词卡"
+        },
+        {
+          "type": "module",
+          "id": "poetry",
+          "label": "📜 古诗词：唐·白居易《池上》"
+        }
+      ]
+    },
     {
       "issue": "第 4 期",
       "week": "2026-W50",
@@ -142,5 +189,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-09"
+  "updatedAt": "2026-12-16"
 }

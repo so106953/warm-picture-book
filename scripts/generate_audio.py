@@ -97,6 +97,7 @@ def parse_learning_tasks():
         ("assets/audio/learning/poem_deng_guan_que_lou_full.mp3", "登鹳雀楼，唐，王之涣。白日依山尽，黄河入海流。欲穷千里目，更上一层楼。"),
         ("assets/audio/learning/poem_feng_full.mp3", "风，唐，李峤。解落三秋叶，能开二月花。过江千尺浪，入竹万竿斜。"),
         ("assets/audio/learning/poem_jiang_nan_full.mp3", "江南，汉乐府。江南可采莲，莲叶何田田。鱼戏莲叶间，鱼戏莲叶东，鱼戏莲叶西，鱼戏莲叶南，鱼戏莲叶北。"),
+        ("assets/audio/learning/poem_chi_shang_full.mp3", "池上，唐，白居易。小娃撑小艇，偷采白莲回。不解藏踪迹，浮萍一道开。"),
     ]
     for path, content in poems_full:
         tasks.append((path, content, ZH_VOICE, "-15%"))
